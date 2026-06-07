@@ -1,0 +1,481 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Email Classifier</title>
+  <style>
+    #voiceSelect{
+      appearance: none;
+      -webkit-appearance: none;
+      -moz-appearance: none;
+      min-width: 260px;
+      padding: 9px 40px 9px 12px;
+      border-radius: 12px;
+      background: rgba(8,16,34,.85);
+      border: 1px solid rgba(255,255,255,.22);
+      color: var(--text);
+      outline: none;
+      box-shadow: 0 8px 20px rgba(0,0,0,.25);
+      background-image:
+        linear-gradient(45deg, transparent 50%, rgba(233,238,252,.95) 50%),
+        linear-gradient(135deg, rgba(233,238,252,.95) 50%, transparent 50%),
+        linear-gradient(to right, transparent, transparent);
+      background-position:
+        calc(100% - 18px) calc(50% - 2px),
+        calc(100% - 12px) calc(50% - 2px),
+        calc(100% - 42px) 50%;
+      background-size: 6px 6px, 6px 6px, 1px 18px;
+      background-repeat: no-repeat;
+    }
+    #voiceSelect:focus{
+      border-color: rgba(110,168,255,.7);
+      box-shadow: 0 0 0 4px rgba(110,168,255,.18), 0 10px 25px rgba(0,0,0,.28);
+    }
+    #voiceSelect option{
+      background: #0b1220;
+      color: var(--text);
+    }
+    :root{
+      --bg:#0b1220;
+      --card:#0f1a2e;
+      --text:#e9eefc;
+      --muted:#a9b6d6;
+      --line:rgba(255,255,255,.10);
+      --accent:#6ea8ff;
+      --accent2:#7c5cff;
+      --ok:#22c55e;
+      --warn:#f59e0b;
+      --err:#ef4444;
+      --shadow: 0 12px 40px rgba(0,0,0,.35);
+    }
+    *{ box-sizing:border-box; }
+    body{
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial;
+      max-width: 860px;
+      margin: 36px auto;
+      padding: 0 16px;
+      color: var(--text);
+      background:
+        radial-gradient(900px 600px at 20% -20%, rgba(110,168,255,.25), transparent 55%),
+        radial-gradient(900px 600px at 110% 10%, rgba(124,92,255,.22), transparent 55%),
+        var(--bg);
+    }
+
+    .card{
+      background: linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.03));
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      box-shadow: var(--shadow);
+      padding: 18px 18px;
+    }
+
+    h2{
+      margin: 0 0 14px 0;
+      font-size: 22px;
+      letter-spacing: .2px;
+    }
+    .sub{
+      margin: -6px 0 14px 0;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.4;
+    }
+
+    .row{ margin: 12px 0; display:flex; gap:10px; align-items:center; flex-wrap:wrap; }
+
+    button{
+      padding: 11px 14px;
+      border: 1px solid rgba(255,255,255,.14);
+      border-radius: 12px;
+      background: linear-gradient(90deg, rgba(110,168,255,.95), rgba(124,92,255,.95));
+      color: #081022;
+      font-weight: 700;
+      cursor: pointer;
+      transition: transform .08s ease, filter .15s ease, opacity .15s ease;
+    }
+    button:active{ transform: translateY(1px); }
+    button:hover{ filter: brightness(1.05); }
+    button:disabled{ opacity:.6; cursor:not-allowed; }
+
+    .pill{
+      padding: 8px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: rgba(255,255,255,.04);
+      color: var(--muted);
+      font-size: 13px;
+      display:inline-flex;
+      gap:8px;
+      align-items:center;
+    }
+    .dot{
+      width: 10px; height: 10px; border-radius: 50%;
+      background: var(--muted);
+      box-shadow: 0 0 0 4px rgba(255,255,255,.04);
+    }
+    .pill.running .dot{ background: var(--warn); }
+    .pill.done .dot{ background: var(--ok); }
+    .pill.error .dot{ background: var(--err); }
+
+    .links{
+      display:grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      margin-top: 6px;
+    }
+    @media (max-width: 620px){
+      .links{ grid-template-columns: 1fr; }
+    }
+
+    a{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap: 10px;
+      padding: 12px 12px;
+      border-radius: 14px;
+      border: 1px solid var(--line);
+      background: rgba(255,255,255,.04);
+      color: var(--text);
+      text-decoration: none;
+      transition: transform .08s ease, background .15s ease;
+    }
+    a:hover{ background: rgba(255,255,255,.07); }
+    a:active{ transform: translateY(1px); }
+    a small{ color: var(--muted); font-size:12px; }
+    .kbd{
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+      font-size: 12px;
+      padding: 2px 8px;
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,.14);
+      background: rgba(0,0,0,.18);
+      color: var(--muted);
+      white-space:nowrap;
+    }
+
+    details summary{
+      cursor:pointer;
+      color: var(--muted);
+      user-select:none;
+      margin-bottom: 8px;
+    }
+    pre{
+      background: rgba(0,0,0,.35);
+      border: 1px solid rgba(255,255,255,.10);
+      color:#e8f0ff;
+      padding: 12px;
+      border-radius: 12px;
+      overflow:auto;
+      max-height: 360px;
+    }
+
+    .footer{
+      margin-top: 12px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    .toggle{
+      display:flex;
+      align-items:center;
+      gap: 8px;
+      padding: 8px 10px;
+      border-radius: 12px;
+      border: 1px solid var(--line);
+      background: rgba(255,255,255,.03);
+      user-select:none;
+      cursor:pointer;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .toggle input{ transform: translateY(1px); }
+
+    .status-msg {
+      padding: 12px;
+      border-radius: 12px;
+      background: rgba(34,197,94,.1);
+      border-left: 3px solid var(--ok);
+      margin-bottom: 12px;
+    }
+    .error-msg {
+      background: rgba(239,68,68,.1);
+      border-left-color: var(--err);
+    }
+    .warning-msg {
+      background: rgba(245,158,11,.1);
+      border-left-color: var(--warn);
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2>Email Classifier</h2>
+    <div class="sub">Phân loại email work/system/trash và tạo task tự động</div>
+
+    <div class="row">
+      <button id="start">Bắt đầu phân loại và tạo task từ email work</button>
+      <button id="stop" style="background: linear-gradient(90deg, var(--err), #b91c1c);">Dừng</button>
+
+      <span id="status" class="pill">
+        <span class="dot"></span>
+        <span id="statusText">Sẵn sàng</span>
+      </span>
+
+      <label class="toggle" title="Dùng trình đọc giọng hệ thống (Web Speech API)">
+        <input id="ttsEnabled" type="checkbox" checked />
+        Giọng đọc
+      </label>
+
+      <label class="toggle" title="Chọn giọng Việt (nếu máy có). Nếu không có sẽ dùng giọng mặc định.">
+        <span>Giọng:</span>
+        <select id="voiceSelect">
+          <option value="">Tự chọn (mặc định)</option>
+        </select>
+      </label>
+    </div>
+
+    <div id="messageArea"></div>
+
+    <div class="row">
+      <div id="links" class="links" style="width:100%;"></div>
+    </div>
+
+    <details class="row">
+      <summary>Raw response</summary>
+      <pre id="raw"></pre>
+    </details>
+
+    <div class="footer">
+      Gợi ý: nếu không nghe tiếng, kiểm tra trình duyệt có chặn autoplay/tts không. Nên dùng Chrome/Edge.<br>
+      Nếu n8n chạy lâu, hãy kiểm tra lại webhook URL: http://localhost:5678/webhook/classify-email
+    </div>
+  </div>
+
+  <script>
+    const btn = document.getElementById('start');
+    const stopBtn = document.getElementById('stop');
+    const statusEl = document.getElementById('status');
+    const statusTextEl = document.getElementById('statusText');
+    const linksEl = document.getElementById('links');
+    const rawEl = document.getElementById('raw');
+    const messageArea = document.getElementById('messageArea');
+
+    const ttsEnabledEl = document.getElementById('ttsEnabled');
+    const voiceSelectEl = document.getElementById('voiceSelect');
+
+    // ===== TTS helpers (GIỮ LẠI) =====
+    function speak(text) {
+      if (!ttsEnabledEl.checked) return;
+      if (!('speechSynthesis' in window)) return;
+
+      window.speechSynthesis.cancel();
+
+      const utter = new SpeechSynthesisUtterance(text);
+      utter.rate = 1.05;
+      utter.pitch = 1.0;
+      utter.volume = 1.0;
+      utter.lang = 'vi-VN';
+
+      const selected = voiceSelectEl.value;
+      if (selected) {
+        const v = speechSynthesis.getVoices().find(x => x.name === selected);
+        if (v) utter.voice = v;
+      }
+
+      window.speechSynthesis.speak(utter);
+    }
+
+    function loadVoices() {
+      if (!('speechSynthesis' in window)) return;
+      const voices = speechSynthesis.getVoices() || [];
+      const current = voiceSelectEl.value;
+
+      voiceSelectEl.querySelectorAll('option:not(:first-child)').forEach(o => o.remove());
+
+      const sorted = [...voices].sort((a,b) => {
+        const av = (a.lang || '').toLowerCase().startsWith('vi') ? 0 : 1;
+        const bv = (b.lang || '').toLowerCase().startsWith('vi') ? 0 : 1;
+        return av - bv || a.name.localeCompare(b.name);
+      });
+
+      for (const v of sorted) {
+        const opt = document.createElement('option');
+        opt.value = v.name;
+        opt.textContent = `${v.name} (${v.lang})`;
+        voiceSelectEl.appendChild(opt);
+      }
+
+      if (current) voiceSelectEl.value = current;
+    }
+
+    loadVoices();
+    if ('speechSynthesis' in window) {
+      speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    // ================================
+
+    function setStatus(state, text) {
+      statusEl.classList.remove('running', 'done', 'error');
+      if (state) statusEl.classList.add(state);
+      statusTextEl.textContent = text;
+    }
+
+    function showMessage(message, type = 'info') {
+      const msgDiv = document.createElement('div');
+      msgDiv.className = `status-msg ${type === 'error' ? 'error-msg' : type === 'warning' ? 'warning-msg' : ''}`;
+      msgDiv.textContent = message;
+      messageArea.appendChild(msgDiv);
+      setTimeout(() => msgDiv.remove(), 8000);
+    }
+
+    // Hàm xử lý response - hỗ trợ cả object và array
+    function normalizeResponse(data) {
+      if (Array.isArray(data) && data.length > 0) {
+        return data[0];
+      }
+      if (data && typeof data === 'object' && !Array.isArray(data)) {
+        return data;
+      }
+      return null;
+    }
+
+    btn.onclick = async () => {
+      btn.disabled = true;
+      setStatus('running', 'Đang chạy...');
+      speak('Bắt đầu phân loại email. Vui lòng chờ.');
+      messageArea.innerHTML = '';
+      linksEl.innerHTML = '';
+      rawEl.textContent = '';
+
+      try {
+        const res = await fetch('http://localhost:8001/start', { method: 'POST' });
+
+        const ct = (res.headers.get('content-type') || '').toLowerCase();
+        let rawData = null;
+
+        if (ct.includes('application/json')) {
+          rawData = await res.json();
+        } else {
+          const t = await res.text();
+          throw new Error('Response không phải JSON: ' + t.slice(0, 180));
+        }
+
+        rawEl.textContent = JSON.stringify(rawData, null, 2);
+
+        const data = normalizeResponse(rawData);
+
+        if (!data) {
+          setStatus('error', 'Response rỗng hoặc không hợp lệ');
+          showMessage('Không nhận được dữ liệu hợp lệ từ n8n', 'error');
+          speak('Không nhận được dữ liệu hợp lệ');
+          return;
+        }
+
+        if (data.ok === false) {
+          setStatus('error', 'n8n báo lỗi');
+          showMessage(data.message || 'Có lỗi từ n8n workflow', 'error');
+          speak('Có lỗi từ hệ thống n8n');
+          return;
+        }
+
+        if (!data.links) {
+          setStatus('error', 'Không nhận được links từ n8n');
+          showMessage('Workflow n8n không trả về links. Kiểm lại cấu hình webhook.', 'warning');
+          speak('Không nhận được liên kết. Hãy kiểm tra n8n');
+          console.error('Response thiếu links:', data);
+          return;
+        }
+
+        setStatus('done', 'Xong');
+        speak('Phân loại hoàn tất. Đã tạo các liên kết để bạn mở.');
+
+        const links = data.links;
+        const driveLink = links.drive;
+
+        linksEl.innerHTML = `
+          <a href="${links.work || '#'}" target="_blank" rel="noopener noreferrer">
+            <div>
+              <div><strong>Mở label Work</strong></div>
+              <small>Gmail label: Work</small>
+            </div>
+            <span class="kbd">WORK</span>
+          </a>
+
+          <a href="${links.system || '#'}" target="_blank" rel="noopener noreferrer">
+            <div>
+              <div><strong>Mở label System</strong></div>
+              <small>Gmail label: System</small>
+            </div>
+            <span class="kbd">SYSTEM</span>
+          </a>
+
+          <a href="${links.trash || '#'}" target="_blank" rel="noopener noreferrer">
+            <div>
+              <div><strong>Mở label Trash</strong></div>
+              <small>Gmail label: Trash</small>
+            </div>
+            <span class="kbd">TRASH</span>
+          </a>
+
+          <a href="${links.tasks || '#'}" target="_blank" rel="noopener noreferrer">
+            <div>
+              <div><strong>Mở Tasks</strong></div>
+              <small>Danh sách việc cần làm</small>
+            </div>
+            <span class="kbd">TASKS</span>
+          </a>
+
+          ${driveLink ? `
+          <a href="${driveLink}" target="_blank" rel="noopener noreferrer">
+            <div>
+              <div><strong>Mở Google Drive</strong></div>
+              <small>File Audio công việc</small>
+            </div>
+            <span class="kbd">DRIVE</span>
+          </a>
+          ` : ''}
+        `;
+
+        if (data.message) {
+          showMessage(data.message, 'info');
+        }
+
+      } catch (e) {
+        console.error('Error:', e);
+        setStatus('error', 'Lỗi: ' + e.message);
+        showMessage(e.message || 'Không thể kết nối tới backend. Đảm bảo ui_backend.py đang chạy ở cổng 8001', 'error');
+        speak('Có lỗi xảy ra. ' + (e && e.message ? e.message : 'Kiểm tra kết nối backend'));
+      } finally {
+        btn.disabled = false;
+      }
+    };
+
+    stopBtn.onclick = async () => {
+      stopBtn.disabled = true;
+      setStatus('running', 'Đang dừng hệ thống...');
+      speak('Đang dừng hệ thống.');
+
+      try {
+        await fetch('http://localhost:8001/stop', { method: 'POST' });
+        setStatus('done', 'Đã gửi lệnh dừng');
+        showMessage('Đã gửi lệnh dừng các tiến trình', 'info');
+      } catch (e) {
+        setStatus('done', 'Đã dừng hệ thống (mất kết nối)');
+        showMessage('Backend đã ngừng hoạt động', 'warning');
+      } finally {
+        setTimeout(() => stopBtn.disabled = false, 2000);
+      }
+    };
+
+    ttsEnabledEl.addEventListener('change', () => {
+      if (ttsEnabledEl.checked) speak('Đã bật giọng đọc.');
+      else window.speechSynthesis && window.speechSynthesis.cancel();
+    });
+
+    voiceSelectEl.addEventListener('change', () => {
+      speak('Đã đổi giọng đọc.');
+    });
+  </script>
+</body>
+</html>

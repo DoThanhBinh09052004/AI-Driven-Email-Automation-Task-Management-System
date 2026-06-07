@@ -1,0 +1,1323 @@
+text,label
+"Submit the monthly financial report by 5 PM today.",1
+"Review the pull request for the login module before noon.",1
+"Schedule a sync-up meeting with the marketing team for Tuesday.",1
+"Email the client regarding the updated project timeline.",1
+"Fix the CSS alignment issue on the landing page header.",1
+"Update the internal documentation for the new API endpoints.",1
+"Prepare the slide deck for the board meeting on Wednesday.",1
+"Research competitor pricing for the new subscription model.",1
+"Draft a job description for the Senior Frontend Developer role.",1
+"Approve the pending vacation requests in the HR portal.",1
+"Book a conference room for the brainstorming session at 2 PM.",1
+"Check the server logs for the intermittent 500 errors.",1
+"Refactor the database connection logic to improve performance.",1
+"Order new office supplies including pens and notebooks.",1
+"Send the contract draft to the legal department for review.",1
+"Create a backup of the production database before the migration.",1
+"Follow up with the vendor about the delayed hardware shipment.",1
+"Set up a demo environment for the potential client.",1
+"Conduct a performance review for the junior designers.",1
+"Write a summary of the feedback from the user testing session.",1
+"Implement the dark mode feature as per the Figma design.",1
+"Archive the completed project folders on the shared drive.",1
+"Assign the high-priority tickets to the backend team.",1
+"Translate the user manual into Spanish by Friday.",1
+"Reboot the staging server to clear the cache.",1
+"Organize the files in the project folder.",1
+"Call the bank to authorize the overseas transaction.",1
+"Print the handouts for the workshop tomorrow morning.",1
+"Verify the bug fix on the staging environment.",1
+"Submit the reimbursement request for the business trip.",1
+"Design a new logo for the internal branding initiative.",1
+"Schedule a 1-on-1 with each team member this week.",1
+"Finalize the budget for the Q4 marketing campaign.",1
+"Add a disclaimer to the bottom of the email template.",1
+"Test the application on mobile devices for responsiveness.",1
+"Update your status on the Jira board by end of day.",1
+"Respond to the customer query about the refund policy.",1
+"Migrate the legacy data to the new cloud storage.",1
+"Configure the firewall settings for the internal network.",1
+"Write a blog post about our new feature release.",1
+"Draft the agenda for the upcoming sprint planning.",1
+"Review the security audit report and list the vulnerabilities.",1
+"Coordinate with the PR agency for the product launch.",1
+"Renew the SSL certificate for the main website.",1
+"Install the latest software updates on all office laptops.",1
+"Prepare the onboarding package for the new hire.",1
+"Scan the signed documents and upload them to the cloud.",1
+"Create a prototype for the new mobile app navigation.",1
+"Distribute the meeting minutes to all participants.",1
+"Clean up the unused assets in the project repository.",1
+"The weather is quite unpredictable these days.",0
+"I think our team is doing a great job overall.",0
+"The office coffee tastes much better than last week.",0
+"I wonder why the internet is so slow this morning.",0
+"It seems like everyone is busy with the launch.",0
+"I feel like we need more clarity on the long-term vision.",0
+"The new office layout is very modern and open.",0
+"Innovation is the key to our future success.",0
+"I missed the announcement during the town hall.",0
+"The user interface looks a bit cluttered to me.",0
+"Lunch today was absolutely delicious.",0
+"I'm worried about the upcoming deadline.",0
+"Communication is essential for remote work.",0
+"The sunset yesterday was truly beautiful.",0
+"I think I left my umbrella in the lobby.",0
+"Our clients seem happy with the recent updates.",0
+"The industry is moving towards AI integration.",0
+"I'm not sure if this is the right approach.",0
+"The weekend went by way too fast.",0
+"It's interesting how technology evolves every year.",0
+"The meeting room is quite cold today.",0
+"I'm feeling very motivated after the workshop.",0
+"The error message is not very descriptive.",0
+"I wish we had more time for creative tasks.",0
+"The printer is making a very strange noise.",0
+"Sometimes I prefer working from a cafe.",0
+"The dashboard metrics are showing some growth.",0
+"I have a feeling this project will be a success.",0
+"The documentation is a bit hard to follow.",0
+"I'm glad we decided to use this framework.",0
+"The commute today was surprisingly smooth.",0
+"I think we are finally on the same page.",0
+"The holiday season is approaching quickly.",0
+"I'm curious about the new design trends.",0
+"The team spirit is very high right now.",0
+"I don't think this color palette works well.",0
+"The presentation was very informative.",0
+"I'm looking forward to the team building event.",0
+"The software is still in its beta phase.",0
+"I remember when we only had five employees.",0
+"The office is very quiet today.",0
+"I think we need to focus more on user experience.",0
+"The snacks in the pantry are running low.",0
+"I'm not a big fan of early morning meetings.",0
+"The new update has a few minor visual bugs.",0
+"I believe we have enough resources for this.",0
+"The marketing strategy is quite aggressive.",0
+"I'm happy with how the website turned out.",0
+"The company culture is very inclusive here.",0
+"I need a short break to clear my head.",0
+"Viết báo cáo doanh thu tháng 5 trước chiều nay.",1
+"Sửa lỗi không đăng nhập được trên thiết bị iOS.",1
+"Hẹn lịch họp với bên đối tác vào sáng thứ Hai.",1
+"Gửi email xác nhận đơn hàng cho khách hàng.",1
+"Cập nhật nội dung cho trang giới thiệu công ty.",1
+"Kiểm tra lại toàn bộ mã nguồn trước khi deploy.",1
+"Chuẩn bị tài liệu thuyết trình cho buổi pitch.",1
+"Tìm kiếm thêm 3 ứng viên cho vị trí thiết kế.",1
+"Soạn thảo hợp đồng cho dự án xây dựng phần mềm.",1
+"Duyệt các yêu cầu nghỉ phép của phòng kỹ thuật.",1
+"Đặt chỗ nhà hàng cho buổi liên hoan tối thứ Sáu.",1
+"Theo dõi tiến độ hoàn thành các task trên Jira.",1
+"Tối ưu hóa tốc độ tải trang của website.",1
+"Mua thêm giấy in và mực cho văn phòng.",1
+"Gửi bản thảo bài viết cho bộ phận truyền thông.",1
+"Sao lưu dữ liệu người dùng định kỳ hàng tuần.",1
+"Liên hệ với nhà cung cấp về việc bảo trì máy chủ.",1
+"Cài đặt môi trường làm việc cho nhân viên mới.",1
+"Đánh giá kết quả thử việc của bạn thực tập sinh.",1
+"Tổng hợp ý kiến phản hồi của khách hàng tháng qua.",1
+"Thêm tính năng thanh toán qua ví điện tử.",1
+"Xóa các tệp tin rác trong thư mục dùng chung.",1
+"Phân công công việc cho nhóm phát triển ứng dụng.",1
+"Dịch tài liệu hướng dẫn sử dụng sang tiếng Anh.",1
+"Khởi động lại modem wifi ở tầng 2.",1
+"Sắp xếp lại hồ sơ nhân sự trong tủ tài liệu.",1
+"Gọi điện cho ngân hàng để kiểm tra dòng tiền.",1
+"In tài liệu cho buổi đào tạo nhân viên mới.",1
+"Xác nhận lại tính năng tìm kiếm trên bản beta.",1
+"Lập phiếu đề nghị thanh toán chi phí công tác.",1
+"Thiết kế banner cho chương trình khuyến mãi.",1
+"Lên lịch họp 1-1 với trưởng bộ phận.",1
+"Chốt ngân sách quảng cáo cho quý tới.",1
+"Thêm dòng bản quyền vào chân trang web.",1
+"Chạy thử kịch bản kiểm thử trên trình duyệt Chrome.",1
+"Cập nhật trạng thái công việc hàng ngày.",1
+"Trả lời khiếu nại của khách hàng về giao hàng.",1
+"Chuyển dữ liệu cũ sang hệ thống quản lý mới.",1
+"Cấu hình bảo mật cho hệ thống mạng nội bộ.",1
+"Viết bài giới thiệu tính năng mới trên fanpage.",1
+"Lên chương trình chi tiết cho buổi họp tuần.",1
+"Rà soát các lỗi bảo mật trong báo cáo kiểm toán.",1
+"Làm việc với bên báo chí để đưa tin sự kiện.",1
+"Gia hạn tên miền cho website chính thức.",1
+"Cài đặt phần mềm diệt virus cho máy tính văn phòng.",1
+"Chuẩn bị quà tặng cho đối tác nhân dịp lễ.",1
+"Quét mã các hóa đơn đỏ và lưu vào máy.",1
+"Xây dựng bản mẫu cho giao diện người dùng mới.",1
+"Gửi biên bản cuộc họp cho các thành viên vắng mặt.",1
+"Dọn dẹp các nhánh code không còn sử dụng trên Git.",1
+"Hôm nay trời đẹp thật đấy, thích hợp để đi chơi.",0
+"Tôi thấy văn hóa công ty mình rất cởi mở.",0
+"Cà phê ở văn phòng dạo này hơi nhạt.",0
+"Không biết tại sao mạng hôm nay lại chập chờn.",0
+"Dường như mọi người đang rất tập trung làm việc.",0
+"Tôi nghĩ chúng ta cần một quy trình rõ ràng hơn.",0
+"Văn phòng mới trang trí trông rất bắt mắt.",0
+"Sáng tạo là yếu tố then chốt trong ngành này.",0
+"Tôi đã lỡ mất thông báo trong buổi họp sáng.",0
+"Giao diện này nhìn hơi rối mắt một chút.",0
+"Bữa trưa hôm nay ở căng tin rất ngon.",0
+"Tôi cảm thấy hơi áp lực với thời hạn sắp tới.",0
+"Giao tiếp là điều rất quan trọng khi làm từ xa.",0
+"Hoàng hôn chiều nay nhìn từ văn phòng thật đẹp.",0
+"Hình như tôi quên chìa khóa ở quầy lễ tân.",0
+"Khách hàng có vẻ rất hài lòng với bản cập nhật.",0
+"Ngành công nghệ đang thay đổi quá nhanh.",0
+"Tôi không chắc đây là giải pháp tốt nhất.",0
+"Cuối tuần trôi qua nhanh quá, chưa kịp nghỉ ngơi.",0
+"Thật thú vị khi thấy AI phát triển như hiện nay.",0
+"Phòng họp này điều hòa có vẻ hơi lạnh.",0
+"Tôi thấy rất hứng khởi sau buổi hội thảo.",0
+"Thông báo lỗi này đọc chẳng hiểu gì cả.",0
+"Ước gì chúng ta có thêm thời gian để nghiên cứu.",0
+"Cái máy in lại phát ra tiếng kêu lạ rồi.",0
+"Đôi khi tôi thích làm việc ở quán cà phê hơn.",0
+"Số liệu trên bảng điều khiển đang tăng trưởng tốt.",0
+"Tôi có niềm tin dự án này sẽ thành công lớn.",0
+"Tài liệu hướng dẫn này hơi khó hiểu một tí.",0
+"Rất vui vì chúng ta đã chọn công nghệ này.",0
+"Đường đi làm sáng nay vắng vẻ lạ thường.",0
+"Tôi nghĩ cuối cùng chúng ta đã hiểu ý nhau.",0
+"Mùa lễ hội đang đến gần rồi mọi người ơi.",0
+"Tôi rất tò mò về xu hướng thiết kế năm nay.",0
+"Tinh thần làm việc của nhóm đang rất tốt.",0
+"Tôi không nghĩ tông màu này phù hợp lắm.",0
+"Buổi thuyết trình hôm nay rất hữu ích.",0
+"Tôi đang rất mong chờ chuyến đi teambuilding.",0
+"Phần mềm này vẫn đang trong giai đoạn thử nghiệm.",0
+"Tôi nhớ hồi công ty mình chỉ mới có vài người.",0
+"Hôm nay văn phòng yên tĩnh đến lạ kỳ.",0
+"Tôi nghĩ cần tập trung hơn vào trải nghiệm người dùng.",0
+"Đồ ăn vặt trong bếp sắp hết rồi.",0
+"Tôi không thích mấy buổi họp sáng sớm lắm.",0
+"Bản cập nhật mới vẫn còn vài lỗi hiển thị nhỏ.",0
+"Tôi tin là chúng ta có đủ nguồn lực để làm.",0
+"Chiến lược marketing lần này khá táo bạo.",0
+"Tôi rất hài lòng với diện mạo mới của trang web.",0
+"Văn hóa chia sẻ ở đây thật tuyệt vời.",0
+"Tôi cần nghỉ tay một chút cho đỡ mỏi mắt.",0
+"Deploy the hotfix to production by 3 PM.",1
+"Invite the candidates for the final interview round.",1
+"Create a Trello board for the new project tasks.",1
+"Update the pricing table on the official website.",1
+"Write a thank-you email to the keynote speaker.",1
+"Analyze the user churn rate for the last quarter.",1
+"Optimize the SQL queries for faster data retrieval.",1
+"Fix the broken links in the footer section.",1
+"Organize the team's shared Google Drive folders.",1
+"Request a quote from the cleaning service company.",1
+"Set up a recurring meeting for the weekly sync.",1
+"Review the legal terms for the new partnership.",1
+"Draft a social media post for the product launch.",1
+"Conduct a code review for the checkout logic.",1
+"Purchase a new domain for the marketing microsite.",1
+"Document the deployment process for the DevOps team.",1
+"Check the inventory of the server hardware.",1
+"Reset the password for the admin account.",1
+"Plan the budget for the annual company retreat.",1
+"Evaluate the results of the A/B testing session.",1
+"Implement the multi-language support for the app.",1
+"Scan all the receipts for the expense report.",1
+"Assign the support tickets to the available agents.",1
+"Translate the privacy policy into French.",1
+"Restart the application server after the update.",1
+"Clean the whiteboard after the meeting finishes.",1
+"Call the insurance provider about the claim.",1
+"Format the Excel sheet for better readability.",1
+"Verify the email verification flow in production.",1
+"Submit the project proposal to the department head.",1
+"Design a mockup for the user dashboard.",1
+"Schedule a call with the technical support team.",1
+"Finalize the technical requirements for the MVP.",1
+"Add a search bar to the blog section.",1
+"Test the website performance on low bandwidth.",1
+"Update the employee handbook with new policies.",1
+"Reply to the feedback from the beta testers.",1
+"Migrate the database to the Amazon RDS instance.",1
+"Configure the SMTP settings for transactional emails.",1
+"Write a script to automate the daily backups.",1
+"Draft the release notes for version 2.1.",1
+"Review the internal security guidelines.",1
+"Coordinate the logistics for the trade show.",1
+"Renew the subscription for the design software.",1
+"Install the necessary plugins for the CMS.",1
+"Prepare a list of questions for the interview.",1
+"Upload the product images to the CDN.",1
+"Create a summary video of the event highlights.",1
+"Distribute the employee engagement survey link.",1
+"Remove the hardcoded credentials from the code.",1
+"The new software update feels a bit laggy.",0
+"I believe we are heading in the right direction.",0
+"The office snacks are much better than before.",0
+"I wonder if we will ever go back to the office full-time.",0
+"It seems the marketing team is very busy.",0
+"I feel like our communication could be improved.",0
+"The mountain view from the office is amazing.",0
+"Simplicity is often the best design principle.",0
+"I totally forgot about the announcement yesterday.",0
+"The mobile app's font is a bit too small.",0
+"The lunch today was quite spicy for me.",0
+"I'm feeling a bit overwhelmed with these tasks.",0
+"Trust is the foundation of a good team.",0
+"The sunrise this morning was breathtaking.",0
+"I think I left my charger at home today.",0
+"The users are giving very positive reviews.",0
+"Remote work has its own set of challenges.",0
+"I'm not sure why this function isn't working.",0
+"The weekend was way too short for resting.",0
+"It's fascinating how fast AI is changing things.",0
+"The lobby area feels very welcoming now.",0
+"I'm feeling very inspired by the guest speaker.",0
+"The documentation for this API is quite poor.",0
+"I wish we could automate this entire process.",0
+"The air conditioner is making a weird rattling sound.",0
+"Sometimes I work better at night than during the day.",0
+"The growth charts look very promising today.",0
+"I have high hopes for the new marketing campaign.",0
+"The user manual is quite lengthy and detailed.",0
+"I'm glad we decided to pivot our strategy.",0
+"The traffic this morning was unusually heavy.",0
+"I think we've finally reached a consensus.",0
+"The end of the year always feels so rushed.",0
+"I'm curious to see the new office design.",0
+"The collaboration between departments is great.",0
+"I don't think the current logo fits our brand.",0
+"The workshop was very interactive and fun.",0
+"I'm looking forward to the holiday break.",0
+"The platform is currently under maintenance.",0
+"I remember when we only had a small office.",0
+"The workplace is very quiet on Friday afternoons.",0
+"I think we should focus on building community.",0
+"The fruit basket in the lounge is almost empty.",0
+"I'm not a fan of these long status meetings.",0
+"The latest patch fixed several annoying bugs.",0
+"I believe we have the best team in the industry.",0
+"The competition is catching up to our features.",0
+"I'm very pleased with the project's progress.",0
+"The company's mission statement is very clear.",0
+"I need a cup of strong coffee to wake up.",0
+"Triển khai bản vá lỗi lên hệ thống chính thức.",1
+"Mời các ứng viên tham gia vòng phỏng vấn cuối.",1
+"Tạo bảng quản lý công việc cho dự án mới.",1
+"Cập nhật bảng giá trên trang web chính thức.",1
+"Viết email cảm ơn diễn giả của buổi hội thảo.",1
+"Phân tích tỷ lệ khách hàng rời bỏ trong quý qua.",1
+"Tối ưu các câu lệnh SQL để truy vấn nhanh hơn.",1
+"Sửa các liên kết bị hỏng ở phần chân trang.",1
+"Sắp xếp lại các thư mục trên Google Drive chung.",1
+"Yêu cầu báo giá từ công ty dịch vụ vệ sinh.",1
+"Lên lịch họp định kỳ hàng tuần cho nhóm.",1
+"Xem xét các điều khoản pháp lý trong hợp đồng.",1
+"Soạn bài đăng mạng xã hội cho buổi ra mắt.",1
+"Kiểm tra mã nguồn của chức năng thanh toán.",1
+"Mua tên miền mới cho trang web tiếp thị.",1
+"Viết hướng dẫn triển khai cho đội ngũ vận hành.",1
+"Kiểm tra danh mục thiết bị phần cứng máy chủ.",1
+"Đặt lại mật khẩu cho tài khoản quản trị viên.",1
+"Lập kế hoạch ngân sách cho chuyến nghỉ mát.",1
+"Đánh giá kết quả của các phiên thử nghiệm A/B.",1
+"Cài đặt hỗ trợ đa ngôn ngữ cho ứng dụng.",1
+"Quét các hóa đơn để làm báo cáo chi phí.",1
+"Phân bổ các yêu cầu hỗ trợ cho nhân viên.",1
+"Dịch chính sách bảo mật sang tiếng Pháp.",1
+"Khởi động lại máy chủ ứng dụng sau cập nhật.",1
+"Lau sạch bảng trắng sau khi kết thúc cuộc họp.",1
+"Gọi cho bên bảo hiểm về hồ sơ bồi thường.",1
+"Định dạng lại tệp Excel để dễ theo dõi hơn.",1
+"Xác minh quy trình xác thực email trên hệ thống.",1
+"Gửi đề xuất dự án cho trưởng bộ phận xem xét.",1
+"Thiết kế bản phác thảo cho bảng điều khiển.",1
+"Đặt lịch gọi điện với đội ngũ hỗ trợ kỹ thuật.",1
+"Chốt các yêu cầu kỹ thuật cho phiên bản đầu.",1
+"Thêm thanh tìm kiếm vào mục tin tức.",1
+"Kiểm tra hiệu năng web khi mạng yếu.",1
+"Cập nhật sổ tay nhân viên với các quy định mới.",1
+"Phản hồi các ý kiến đóng góp từ người dùng.",1
+"Chuyển cơ sở dữ liệu sang dịch vụ lưu trữ mới.",1
+"Cấu hình các cài đặt gửi email tự động.",1
+"Viết mã tự động hóa việc sao lưu hàng ngày.",1
+"Soạn ghi chú phát hành cho phiên bản 2.1.",1
+"Xem lại các hướng dẫn bảo mật nội bộ.",1
+"Phối hợp hậu cần cho buổi triển lãm thương mại.",1
+"Gia hạn đăng ký phần mềm thiết kế đồ họa.",1
+"Cài đặt các tiện ích cần thiết cho hệ thống.",1
+"Chuẩn bị danh sách câu hỏi cho buổi phỏng vấn.",1
+"Tải các hình ảnh sản phẩm lên hệ thống lưu trữ.",1
+"Tạo video tóm tắt các điểm nhấn của sự kiện.",1
+"Gửi liên kết khảo sát mức độ hài lòng nhân viên.",1
+"Loại bỏ các thông tin đăng nhập cứng trong mã.",1
+"Bản cập nhật phần mềm mới cảm thấy hơi chậm.",0
+"Tôi tin rằng chúng ta đang đi đúng hướng.",0
+"Đồ ăn vặt ở văn phòng ngon hơn trước nhiều.",0
+"Không biết bao giờ chúng ta mới đi làm lại đủ.",0
+"Có vẻ như nhóm marketing đang rất bận rộn.",0
+"Tôi cảm thấy việc giao tiếp cần được cải thiện.",0
+"Góc nhìn ra núi từ văn phòng thật là tuyệt.",0
+"Sự đơn giản thường là nguyên tắc thiết kế tốt.",0
+"Tôi hoàn toàn quên mất thông báo ngày hôm qua.",0
+"Phông chữ trên ứng dụng di động hơi bị nhỏ.",0
+"Bữa trưa hôm nay hơi cay so với khẩu vị của tôi.",0
+"Tôi cảm thấy hơi bị quá tải với đống việc này.",0
+"Sự tin tưởng là nền tảng của một nhóm tốt.",0
+"Bình minh sáng nay trông thật là ngoạn mục.",0
+"Tôi nghĩ mình đã để quên sạc ở nhà hôm nay.",0
+"Người dùng đang đưa ra những đánh giá tích cực.",0
+"Làm việc từ xa cũng có những thử thách riêng.",0
+"Tôi không hiểu tại sao hàm này lại không chạy.",0
+"Cuối tuần quá ngắn để có thể nghỉ ngơi đủ.",0
+"Thật kinh ngạc khi thấy AI thay đổi mọi thứ.",0
+"Khu vực sảnh chờ giờ đây trông rất thân thiện.",0
+"Tôi thấy rất được truyền cảm hứng bởi diễn giả.",0
+"Tài liệu hướng dẫn cho API này khá là tệ.",0
+"Ước gì mình có thể tự động hóa toàn bộ việc này.",0
+"Máy điều hòa đang phát ra tiếng kêu rè rè.",0
+"Đôi khi tôi làm việc đêm hiệu quả hơn ban ngày.",0
+"Các biểu đồ tăng trưởng trông rất hứa hẹn.",0
+"Tôi đặt nhiều kỳ vọng vào chiến dịch marketing mới.",0
+"Sách hướng dẫn sử dụng khá dài và chi tiết.",0
+"Tôi mừng là chúng ta đã quyết định thay đổi.",0
+"Giao thông sáng nay đông đúc một cách bất thường.",0
+"Tôi nghĩ cuối cùng chúng ta cũng đã thống nhất.",0
+"Cuối năm lúc nào cũng cảm thấy thật vội vã.",0
+"Tôi rất tò mò muốn xem thiết kế văn phòng mới.",0
+"Sự phối hợp giữa các bộ phận thật là tuyệt vời.",0
+"Tôi không nghĩ logo hiện tại hợp với thương hiệu.",0
+"Buổi hội thảo diễn ra rất sôi nổi và vui vẻ.",0
+"Tôi đang rất mong chờ kỳ nghỉ lễ sắp tới.",0
+"Nền tảng hiện đang trong quá trình bảo trì.",0
+"Tôi nhớ hồi chúng ta còn ở văn phòng nhỏ xíu.",0
+"Nơi làm việc rất yên tĩnh vào chiều thứ Sáu.",0
+"Tôi nghĩ chúng ta nên tập trung xây dựng cộng đồng.",0
+"Giỏ trái cây ở phòng chờ gần như đã hết sạch.",0
+"Tôi không thích mấy buổi họp báo cáo dài dòng.",0
+"Bản vá mới nhất đã sửa được mấy lỗi khó chịu.",0
+"Tôi tin rằng chúng ta có đội ngũ giỏi nhất ngành.",0
+"Các đối thủ đang đuổi kịp các tính năng của mình.",0
+"Tôi rất hài lòng với tiến độ của dự án hiện tại.",0
+"Tuyên bố sứ mệnh của công ty rất rõ ràng.",0
+"Tôi cần một tách cà phê thật đậm để tỉnh táo.",0
+"Verify the data migration integrity by tomorrow.",1
+"Draft an internal memo about the hybrid work policy.",1
+"Set up the project environment on the cloud.",1
+"Fix the overflow bug in the mobile navigation menu.",1
+"Schedule a call with the AWS support team.",1
+"Create a new Jira sprint for the next two weeks.",1
+"Write the technical specifications for the API.",1
+"Review the candidate resumes for the QA position.",1
+"Assign the bug tickets to the backend developers.",1
+"Update the customer support FAQ section.",1
+"Submit the VAT declaration for the last quarter.",1
+"Conduct a security check on the staging server.",1
+"Prepare the agenda for the stakeholder meeting.",1
+"Draft a newsletter for our existing subscribers.",1
+"Buy a new laptop for the design department.",1
+"Document the error codes for the client application.",1
+"Check the daily traffic on the analytics dashboard.",1
+"Refactor the authentication middleware for security.",1
+"Send the final design files to the print shop.",1
+"Research potential vendors for the CRM software.",1
+"Test the file upload limit on the new server.",1
+"Clean up the temp files on the server storage.",1
+"Schedule a training session for the new tool.",1
+"Update the software version in the config files.",1
+"Finalize the minutes of the steering committee.",1
+"Request access to the production logs.",1
+"Fix the broken icons in the dashboard view.",1
+"Coordinate with the HR team for the recruitment.",1
+"Update the team calendar with public holidays.",1
+"Draft a social media policy for employees.",1
+"Test the checkout flow with multiple currencies.",1
+"Review the monthly cloud infrastructure costs.",1
+"Create a backup of the staging database.",1
+"Update the readme file for the library.",1
+"Implement a CAPTCHA on the registration page.",1
+"Verify the SSL certificate expiration dates.",1
+"Prepare a feedback form for the webinar.",1
+"Archive the Slack channels of finished projects.",1
+"Call the internet service provider about the outage.",1
+"Configure the environment variables for Docker.",1
+"Write a Python script for data processing.",1
+"Add a table of contents to the user guide.",1
+"Plan the next team outing to the mountains.",1
+"Conduct an internal audit of the project files.",1
+"Check the status of the ongoing legal review.",1
+"Submit the monthly progress report to the CEO.",1
+"Organize the photos from the last company event.",1
+"Deploy the new landing page by midnight.",1
+"Renew the antivirus license for the office.",1
+"Review the performance of the current marketing ads.",1
+"The weather is perfect for a walk outside.",0
+"I think our codebase is becoming a bit legacy.",0
+"The snacks today were much healthier than usual.",0
+"I wonder if I should buy a new mechanical keyboard.",0
+"It seems like the server is a bit overloaded.",0
+"I feel like our team culture is our biggest asset.",0
+"The office plant looks a bit dry today.",0
+"Efficiency is just as important as creativity.",0
+"I almost forgot about the meeting this afternoon.",0
+"The dark mode on this app is very well-designed.",0
+"Lunch was great, but I'm feeling sleepy now.",0
+"I'm quite excited about the new project roadmap.",0
+"Honesty is the best policy in team management.",0
+"The stars look very clear tonight from here.",0
+"I think I left my glasses in the breakroom.",0
+"The new features are getting mixed reviews.",0
+"Flexibility is key when working in a startup.",0
+"I'm not sure why the build is failing again.",0
+"The holidays are the best time to recharge.",0
+"It's amazing how much data we generate daily.",0
+"The cafeteria food has improved significantly.",0
+"I'm feeling very productive after that coffee.",0
+"The documentation for this module is missing.",0
+"I wish I could learn a new language this year.",0
+"The elevator is making a very high-pitched noise.",0
+"Sometimes the best ideas come in the shower.",0
+"The user engagement metrics are soaring.",0
+"I have high expectations for this year's bonus.",0
+"The tutorial video was a bit too long to watch.",0
+"I'm glad we decided to use a microservices architecture.",0
+"The train was delayed by fifteen minutes today.",0
+"I think we are finally getting somewhere.",0
+"The Christmas lights are already being put up.",0
+"I'm curious about the new iPhone features.",0
+"The collaboration on this project was top-notch.",0
+"I don't think this font represents our brand well.",0
+"The webinar was quite educational and useful.",0
+"I'm looking forward to the next long weekend.",0
+"The system is currently undergoing a stress test.",0
+"I remember when we only had one small client.",0
+"The office is very lively on Monday mornings.",0
+"I think we should emphasize our unique selling point.",0
+"The milk in the fridge is past its expiry date.",0
+"I'm not a big fan of these technical debt issues.",0
+"The new update fixed the battery drain problem.",0
+"I believe we have a solid plan for the future.",0
+"The market competition is becoming very fierce.",0
+"I'm very happy with my current career path.",0
+"The company vision inspires me every single day.",0
+"I need a short walk to get my energy back.",0
+"Kiểm tra tính toàn vẹn của dữ liệu trước ngày mai.",1
+"Soạn thảo thông báo nội bộ về chính sách làm việc.",1
+"Thiết lập môi trường dự án trên nền tảng đám mây.",1
+"Sửa lỗi tràn nội dung trên thanh điều hướng di động.",1
+"Đặt lịch trao đổi với đội ngũ hỗ trợ kỹ thuật AWS.",1
+"Tạo chu kỳ làm việc mới trên hệ thống Jira.",1
+"Viết các đặc tả kỹ thuật cho hệ thống API.",1
+"Xem xét hồ sơ của các ứng viên cho vị trí QA.",1
+"Phân công các lỗi phần mềm cho đội ngũ lập trình.",1
+"Cập nhật phần câu hỏi thường gặp cho khách hàng.",1
+"Nộp tờ khai thuế giá trị gia tăng cho quý trước.",1
+"Thực hiện kiểm tra bảo mật trên máy chủ thử nghiệm.",1
+"Chuẩn bị nội dung cho cuộc họp với các cổ đông.",1
+"Soạn thảo bản tin gửi cho các khách hàng đăng ký.",1
+"Mua máy tính xách tay mới cho phòng thiết kế.",1
+"Ghi chép các mã lỗi cho ứng dụng phía người dùng.",1
+"Kiểm tra lưu lượng truy cập trên bảng phân tích.",1
+"Tối ưu lại lớp trung gian xác thực để bảo mật hơn.",1
+"Gửi các tệp thiết kế cuối cùng cho xưởng in.",1
+"Tìm hiểu các nhà cung cấp phần mềm quản lý CRM.",1
+"Kiểm tra giới hạn tải tệp lên trên máy chủ mới.",1
+"Dọn dẹp các tệp tạm thời trên ổ lưu trữ máy chủ.",1
+"Lên lịch buổi đào tạo sử dụng công cụ mới.",1
+"Cập nhật phiên bản phần mềm trong các tệp cấu hình.",1
+"Hoàn thiện biên bản họp của ban điều hành.",1
+"Yêu cầu quyền truy cập vào nhật ký hệ thống.",1
+"Sửa các biểu tượng bị lỗi trên giao diện quản trị.",1
+"Phối hợp với phòng nhân sự để tuyển dụng nhân sự.",1
+"Cập nhật các ngày lễ vào lịch làm việc chung.",1
+"Soạn thảo quy định sử dụng mạng xã hội cho nhân viên.",1
+"Kiểm tra quy trình thanh toán với nhiều loại tiền.",1
+"Xem xét chi phí hạ tầng đám mây hàng tháng.",1
+"Tạo bản sao lưu cho cơ sở dữ liệu thử nghiệm.",1
+"Cập nhật tệp hướng dẫn cho thư viện mã nguồn.",1
+"Cài đặt mã xác thực trên trang đăng ký tài khoản.",1
+"Kiểm tra ngày hết hạn của các chứng chỉ bảo mật.",1
+"Chuẩn bị mẫu khảo sát cho buổi hội thảo trực tuyến.",1
+"Lưu trữ các kênh Slack của những dự án đã xong.",1
+"Gọi cho nhà mạng về sự cố mất kết nối internet.",1
+"Cấu hình các biến môi trường cho hệ thống Docker.",1
+"Viết một đoạn mã Python để xử lý dữ liệu thô.",1
+"Thêm mục lục vào tài liệu hướng dẫn người dùng.",1
+"Lên kế hoạch cho chuyến dã ngoại núi của nhóm.",1
+"Thực hiện kiểm tra nội bộ các tệp tin dự án.",1
+"Kiểm tra trạng thái của quá trình đánh giá pháp lý.",1
+"Gửi báo cáo tiến độ hàng tháng cho giám đốc.",1
+"Sắp xếp ảnh từ sự kiện cuối năm của công ty.",1
+"Triển khai trang giới thiệu mới trước nửa đêm.",1
+"Gia hạn bản quyền phần mềm diệt virus văn phòng.",1
+"Đánh giá hiệu quả của các quảng cáo hiện tại.",1
+"Thời tiết hôm nay thật hoàn hảo để đi dạo.",0
+"Tôi nghĩ mã nguồn của mình đang dần trở nên cũ kỹ.",0
+"Đồ ăn nhẹ hôm nay lành mạnh hơn mọi khi nhiều.",0
+"Không biết tôi có nên mua bàn phím cơ mới không.",0
+"Có vẻ như máy chủ đang bị quá tải một chút.",0
+"Tôi thấy văn hóa nhóm là tài sản lớn nhất của mình.",0
+"Cây xanh trong văn phòng hôm nay trông hơi héo.",0
+"Hiệu quả cũng quan trọng không kém gì sự sáng tạo.",0
+"Suýt chút nữa là tôi quên mất buổi họp chiều nay.",0
+"Chế độ tối trên ứng dụng này được thiết kế rất tốt.",0
+"Bữa trưa rất ngon, nhưng giờ tôi thấy hơi buồn ngủ.",0
+"Tôi khá hào hứng với lộ trình dự án mới này.",0
+"Trung thực là chính sách tốt nhất trong quản lý.",0
+"Các vì sao đêm nay nhìn từ đây thật là rõ.",0
+"Tôi nghĩ mình đã để quên kính ở phòng nghỉ rồi.",0
+"Các tính năng mới đang nhận được nhiều ý kiến trái chiều.",0
+"Sự linh hoạt là yếu tố then chốt khi làm startup.",0
+"Tôi không chắc tại sao quá trình build lại lỗi nữa.",0
+"Kỳ nghỉ là thời gian tốt nhất để nạp lại năng lượng.",0
+"Thật kinh ngạc về lượng dữ liệu chúng ta tạo ra.",0
+"Đồ ăn ở căng tin đã được cải thiện đáng kể.",0
+"Tôi cảm thấy rất làm việc hiệu quả sau ly cà phê.",0
+"Tài liệu cho mô-đun này hiện tại vẫn còn thiếu.",0
+"Ước gì tôi có thể học thêm một ngôn ngữ năm nay.",0
+"Thang máy đang phát ra tiếng kêu rất chói tai.",0
+"Đôi khi những ý tưởng hay nhất đến khi đang tắm.",0
+"Các chỉ số tương tác người dùng đang tăng vọt.",0
+"Tôi có kỳ vọng cao vào khoản thưởng năm nay.",0
+"Video hướng dẫn hơi dài quá để có thể xem hết.",0
+"Mừng là chúng ta đã chọn kiến trúc microservices.",0
+"Chuyến tàu hôm nay đã bị trễ mất mười lăm phút.",0
+"Tôi nghĩ cuối cùng chúng ta cũng đạt được gì đó.",0
+"Đèn Giáng sinh đã bắt đầu được treo lên rồi.",0
+"Tôi tò mò về các tính năng mới của iPhone.",0
+"Sự hợp tác trong dự án này thật là tuyệt vời.",0
+"Tôi không nghĩ phông chữ này đại diện tốt cho hiệu.",0
+"Buổi hội thảo trực tuyến khá bổ ích và thực tế.",0
+"Tôi đang mong chờ đến kỳ nghỉ dài ngày tiếp theo.",0
+"Hệ thống hiện đang thực hiện kiểm tra chịu tải.",0
+"Tôi nhớ hồi chúng ta chỉ mới có một khách hàng nhỏ.",0
+"Văn phòng rất sôi động vào các sáng thứ Hai.",0
+"Tôi nghĩ nên nhấn mạnh vào điểm bán hàng độc nhất.",0
+"Sữa trong tủ lạnh đã quá hạn sử dụng mất rồi.",0
+"Tôi không thích mấy vấn đề về nợ kỹ thuật này.",0
+"Bản cập nhật mới đã sửa lỗi hao pin điện thoại.",0
+"Tôi tin rằng chúng ta có một kế hoạch vững chắc.",0
+"Cạnh tranh trên thị trường đang trở nên rất khốc liệt.",0
+"Tôi rất hài lòng với con đường sự nghiệp hiện tại.",0
+"Tầm nhìn của công ty truyền cảm hứng cho tôi mỗi ngày.",0
+"Tôi cần đi bộ một chút để lấy lại năng lượng.",0
+"Implement the dark mode switch in the settings menu.",1
+"Request a refund for the canceled software subscription.",1
+"Set up a feedback loop with the customer success team.",1
+"Fix the slow loading speed of the product images.",1
+"Schedule a security walkthrough with the IT manager.",1
+"Create a Kanban board for the marketing department.",1
+"Write the unit tests for the user authentication.",1
+"Review the legal compliance of the new feature.",1
+"Assign the content creation tasks to the writers.",1
+"Update the internal wiki with the latest project info.",1
+"Submit the annual tax return before the deadline.",1
+"Conduct a user experience audit on the mobile app.",1
+"Prepare the minutes for the project kick-off meeting.",1
+"Draft a press release for the major partnership announcement.",1
+"Buy extra monitors for the developers' workstations.",1
+"Document the database schema for the new module.",1
+"Check the Google Analytics reports for weekly trends.",1
+"Refactor the file storage logic to support S3.",1
+"Send the final PDF version to the department head.",1
+"Research the best project management software for startups.",1
+"Test the performance of the search feature on the site.",1
+"Clean up the outdated files from the cloud storage.",1
+"Schedule a webinar session for our potential leads.",1
+"Update the library dependencies to the latest versions.",1
+"Finalize the action items from the strategy session.",1
+"Request a meeting room for the board of directors.",1
+"Fix the broken styling on the checkout success page.",1
+"Coordinate the lunch catering for the workshop.",1
+"Update the holiday calendar on the company intranet.",1
+"Draft a non-disclosure agreement for the new partner.",1
+"Test the email notification triggers in production.",1
+"Review the quarterly results with the finance team.",1
+"Create a dump of the production database for testing.",1
+"Update the README.md with clear installation steps.",1
+"Implement a rate limiter on the public API.",1
+"Verify the backup recovery process once again.",1
+"Prepare a feedback survey for the internal training.",1
+"Archive the completed Jira tickets from last year.",1
+"Call the electricity company about the high bill.",1
+"Configure the environment variables for the CI/CD pipeline.",1
+"Write a script to fetch data from the external API.",1
+"Add a search function to the internal documentation.",1
+"Plan the travel itinerary for the conference next month.",1
+"Conduct a technical interview for the backend role.",1
+"Check the remaining storage on the main server.",1
+"Submit the design proposal to the creative director.",1
+"Organize the shared project files into clear subfolders.",1
+"Deploy the security patches to all web servers.",1
+"Renew the SSL certificate for the subdomains.",1
+"Review the latest user feedback from the App Store.",1
+"The sunset colors today are quite vibrant.",0
+"I think our team meeting was very productive.",0
+"The office snacks are disappearing very fast today.",0
+"I wonder if we should try a new project management tool.",0
+"It seems like the server is a bit slow today.",0
+"I feel like our communication is improving every day.",0
+"The office environment is very quiet and peaceful.",0
+"Perfection is often the enemy of the good.",0
+"I almost forgot to bring my lunch today.",0
+"The user interface on this website is very intuitive.",0
+"Lunch today was great, but I'm a bit full now.",0
+"I'm really excited about the upcoming features.",0
+"Transparency is crucial for a healthy workspace.",0
+"The morning air is so fresh and crisp today.",0
+"I think I left my notebook in the conference room.",0
+"The new updates are receiving positive feedback.",0
+"Working from home has its pros and cons.",0
+"I'm not sure why the script is taking so long.",0
+"A good rest is necessary for high performance.",0
+"It's fascinating how much technology has advanced.",0
+"The cafeteria menu is quite diverse this week.",0
+"I'm feeling very motivated to finish my tasks.",0
+"The documentation for this module is very clear.",0
+"I wish I had more time for learning new skills.",0
+"The printer is out of ink again, as usual.",0
+"Sometimes I prefer working in a busy environment.",0
+"The engagement metrics are looking better than ever.",0
+"I have high hopes for our team's success.",0
+"The training video was very informative and helpful.",0
+"I'm glad we decided to use this modern framework.",0
+"The morning commute was surprisingly quick today.",0
+"I think we are finally starting to see results.",0
+"The holiday spirit is already in the air.",0
+"I'm curious about the latest tech trends.",0
+"The team collaboration was excellent on this task.",0
+"I don't think this font is readable enough.",0
+"The presentation was quite engaging and fun.",0
+"I'm looking forward to the next long weekend.",0
+"The platform is currently being updated by the team.",0
+"I remember when we only had a few team members.",0
+"The office is very lively on Wednesday afternoons.",0
+"I think we should focus on our core competencies.",0
+"The water dispenser in the lounge is empty.",0
+"I'm not a big fan of these last-minute changes.",0
+"The new software patch fixed several critical bugs.",0
+"I believe we have a very talented team here.",0
+"The market is changing very rapidly these days.",0
+"I'm very satisfied with my current role.",0
+"The company values are very important to me.",0
+"I need a short break to stretch my legs.",0
+"Cài đặt chế độ tối trong menu cài đặt.",1
+"Yêu cầu hoàn tiền cho gói phần mềm đã hủy.",1
+"Thiết lập kênh phản hồi với đội ngũ chăm sóc khách hàng.",1
+"Sửa tốc độ tải chậm của các hình ảnh sản phẩm.",1
+"Hẹn lịch kiểm tra bảo mật với quản lý IT.",1
+"Tạo bảng Kanban cho bộ phận marketing.",1
+"Viết các bài kiểm tra đơn vị cho phần xác thực.",1
+"Xem xét tính tuân thủ pháp lý của tính năng mới.",1
+"Giao nhiệm vụ viết nội dung cho các biên tập viên.",1
+"Cập nhật thông tin dự án mới nhất lên wiki nội bộ.",1
+"Nộp tờ khai thuế hàng năm trước hạn chót.",1
+"Thực hiện kiểm tra trải nghiệm người dùng trên ứng dụng.",1
+"Chuẩn bị biên bản cho buổi họp khởi động dự án.",1
+"Soạn thông cáo báo chí cho việc ký kết hợp tác.",1
+"Mua thêm màn hình cho bàn làm việc của lập trình viên.",1
+"Viết tài liệu cấu trúc cơ sở dữ liệu cho mô-đun mới.",1
+"Kiểm tra báo cáo Google Analytics hàng tuần.",1
+"Tối ưu hóa logic lưu trữ tệp tin để hỗ trợ S3.",1
+"Gửi bản PDF cuối cùng cho trưởng bộ phận.",1
+"Nghiên cứu phần mềm quản lý dự án tốt nhất cho startup.",1
+"Kiểm tra hiệu suất của tính năng tìm kiếm trên trang.",1
+"Dọn dẹp các tệp cũ lỗi thời khỏi bộ nhớ đám mây.",1
+"Lên lịch một buổi hội thảo trực tuyến cho khách hàng.",1
+"Cập nhật các thư viện phụ thuộc lên phiên bản mới.",1
+"Hoàn thiện các đầu việc cần làm sau buổi họp chiến lược.",1
+"Đặt phòng họp cho hội đồng quản trị.",1
+"Sửa lỗi giao diện trên trang thanh toán thành công.",1
+"Phối hợp đặt suất ăn trưa cho buổi đào tạo.",1
+"Cập nhật lịch nghỉ lễ trên mạng nội bộ công ty.",1
+"Soạn thảo thỏa thuận bảo mật cho đối tác mới.",1
+"Kiểm tra các thông báo email trên môi trường thực tế.",1
+"Xem xét kết quả kinh doanh quý với đội tài chính.",1
+"Tạo bản sao lưu cơ sở dữ liệu chính để thử nghiệm.",1
+"Cập nhật tệp README.md với các bước cài đặt rõ ràng.",1
+"Cài đặt giới hạn truy cập cho API công cộng.",1
+"Xác minh lại quy trình phục hồi dữ liệu sao lưu.",1
+"Chuẩn bị mẫu khảo sát phản hồi cho buổi đào tạo nội bộ.",1
+"Lưu trữ các thẻ công việc Jira đã hoàn thành từ năm ngoái.",1
+"Gọi cho công ty điện lực về hóa đơn tiền điện cao.",1
+"Cấu hình các biến môi trường cho quy trình CI/CD.",1
+"Viết một kịch bản để lấy dữ liệu từ API bên ngoài.",1
+"Thêm chức năng tìm kiếm vào tài liệu nội bộ.",1
+"Lên kế hoạch lộ trình di chuyển cho buổi hội thảo tháng sau.",1
+"Thực hiện phỏng vấn kỹ thuật cho vị trí backend.",1
+"Kiểm tra dung lượng lưu trữ còn lại trên máy chủ chính.",1
+"Gửi đề xuất thiết kế cho giám đốc sáng tạo.",1
+"Sắp xếp các tệp dự án dùng chung vào các thư mục con.",1
+"Triển khai các bản vá bảo mật cho toàn bộ máy chủ web.",1
+"Gia hạn chứng chỉ SSL cho các tên miền phụ.",1
+"Xem lại các phản hồi mới nhất của người dùng trên App Store.",1
+"Màu sắc của hoàng hôn hôm nay thật rực rỡ.",0
+"Tôi nghĩ buổi họp nhóm vừa rồi rất hiệu quả.",0
+"Đồ ăn vặt văn phòng hôm nay hết nhanh quá.",0
+"Không biết chúng ta có nên thử công cụ quản lý mới không.",0
+"Có vẻ như máy chủ hôm nay hơi chậm.",0
+"Tôi cảm thấy việc giao tiếp đang tốt lên từng ngày.",0
+"Môi trường văn phòng thật yên tĩnh và thanh bình.",0
+"Sự hoàn hảo thường là kẻ thù của cái tốt.",0
+"Suýt nữa thì tôi quên mang theo bữa trưa hôm nay.",0
+"Giao diện người dùng của trang web này rất trực quan.",0
+"Bữa trưa hôm nay rất ngon, nhưng giờ tôi hơi no.",0
+"Tôi thực sự hào hứng với những tính năng sắp ra mắt.",0
+"Sự minh bạch rất quan trọng cho một không gian làm việc khỏe mạnh.",0
+"Không khí buổi sáng hôm nay thật trong lành và mát mẻ.",0
+"Tôi nghĩ mình đã để quên sổ ghi chép trong phòng họp.",0
+"Các bản cập nhật mới đang nhận được phản hồi tích cực.",0
+"Làm việc tại nhà có những ưu điểm và nhược điểm riêng.",0
+"Tôi không chắc tại sao kịch bản này lại chạy lâu như vậy.",0
+"Nghỉ ngơi tốt là cần thiết để đạt được hiệu suất cao.",0
+"Thật thú vị khi thấy công nghệ đã tiến xa như thế nào.",0
+"Thực đơn căng tin tuần này khá đa dạng.",0
+"Tôi cảm thấy rất có động lực để hoàn thành các nhiệm vụ.",0
+"Tài liệu hướng dẫn cho mô-đun này rất rõ ràng.",0
+"Ước gì tôi có thêm thời gian để học các kỹ năng mới.",0
+"Máy in lại hết mực rồi, như mọi khi.",0
+"Đôi khi tôi thích làm việc trong một môi trường bận rộn.",0
+"Các chỉ số tương tác đang trông tốt hơn bao giờ hết.",0
+"Tôi có niềm hy vọng lớn vào sự thành công của nhóm.",0
+"Video đào tạo rất nhiều thông tin và hữu ích.",0
+"Tôi mừng là chúng ta đã quyết định dùng framework hiện đại này.",0
+"Quãng đường đi làm sáng nay nhanh đến bất ngờ.",0
+"Tôi nghĩ cuối cùng chúng ta đã bắt đầu thấy kết quả.",0
+"Không khí lễ hội đã bắt đầu lan tỏa rồi.",0
+"Tôi rất tò mò về những xu hướng công nghệ mới nhất.",0
+"Sự hợp tác của nhóm trong nhiệm vụ này thật tuyệt vời.",0
+"Tôi không nghĩ phông chữ này đủ dễ đọc.",0
+"Buổi thuyết trình khá lôi cuốn và vui nhộn.",0
+"Tôi đang mong chờ đến kỳ nghỉ dài ngày tiếp theo.",0
+"Nền tảng hiện đang được đội ngũ cập nhật.",0
+"Tôi nhớ hồi chúng ta mới chỉ có vài thành viên.",0
+"Văn phòng rất náo nhiệt vào các chiều thứ Tư.",0
+"Tôi nghĩ chúng ta nên tập trung vào năng lực cốt lõi của mình.",0
+"Bình nước trong phòng nghỉ đã hết nước rồi.",0
+"Tôi không thích mấy thay đổi vào phút chót này lắm.",0
+"Bản vá phần mềm mới đã sửa được vài lỗi nghiêm trọng.",0
+"Tôi tin rằng chúng ta có một đội ngũ rất tài năng ở đây.",0
+"Thị trường đang thay đổi rất nhanh chóng dạo gần đây.",0
+"Tôi rất hài lòng với vai trò hiện tại của mình.",0
+"Các giá trị của công ty rất quan trọng đối với tôi.",0
+"Tôi cần nghỉ một chút để vươn vai.",0
+"Update the security policy by the end of the week.",1
+"Translate the website landing page into Japanese.",1
+"Research best practices for remote team engagement.",1
+"Set up the test environment for the new feature.",1
+"Prepare a presentation for the quarterly review.",1
+"Order business cards for the sales department.",1
+"Schedule a monthly one-on-one with the manager.",1
+"Refactor the CSS to improve site performance.",1
+"Review the project budget and report discrepancies.",1
+"Approve the new designs for the mobile app.",1
+"Submit the final report to the project sponsor.",1
+"Coordinate the schedule for the summer interns.",1
+"Fix the display error on the customer profile page.",1
+"Create a social media content calendar for July.",1
+"Assign the new development tasks in the sprint.",1
+"Document the API integration for the partner team.",1
+"Update the software dependencies in the repository.",1
+"Conduct a training session on the new CRM system.",1
+"Prepare the invitation list for the company event.",1
+"Scan and upload the signed service agreements.",1
+"Follow up with the candidate after the interview.",1
+"Verify the data backups on the secondary server.",1
+"Write a summary of the client meeting notes.",1
+"Optimize the homepage images for faster loading.",1
+"Clean the common area after the lunch break.",1
+"Call the bank to inquire about the business loan.",1
+"Print the posters for the upcoming trade show.",1
+"Submit the reimbursement for travel expenses.",1
+"Renew the annual domain registration for our site.",1
+"Test the user interface across multiple browsers.",1
+"Configure the email server for outgoing messages.",1
+"Write a blog post about the company's milestones.",1
+"Schedule a call with the legal advisor for tomorrow.",1
+"Update the company directory with new employees.",1
+"Design a mockup for the new feature request.",1
+"Review the security audit results with the team.",1
+"Conduct a usability test for the new dashboard.",1
+"Archive the completed projects on the main server.",1
+"Draft the agenda for the department meeting.",1
+"Check the status of the current marketing ads.",1
+"Send the project update to all stakeholders.",1
+"Set up a demo account for the interested prospect.",1
+"Coordinate with the logistics team for the delivery.",1
+"Install the latest OS patches on the servers.",1
+"Prepare the onboarding materials for new starters.",1
+"Upload the tutorial videos to the internal portal.",1
+"Create a task list for the upcoming product launch.",1
+"Review the code changes in the last pull request.",1
+"Request feedback from the participants after the talk.",1
+"Renew the SSL certificate for the primary domain.",1
+"The sunrise was absolutely beautiful this morning.",0
+"I think our team is making great progress.",0
+"The snacks in the pantry are quite tasty today.",0
+"I wonder if we should reorganize the office space.",0
+"It seems the internet is a bit slow today.",0
+"I feel like we are finally hitting our stride.",0
+"The office is unusually quiet this afternoon.",0
+"Creativity often comes from unexpected places.",0
+"I almost forgot to call my mom today.",0
+"The new app design is very modern and sleek.",0
+"Lunch was delicious, but I feel a bit full now.",0
+"I'm really excited about the company's future.",0
+"Communication is essential for team success.",0
+"The mountain view is so clear after the rain.",0
+"I think I left my laptop charger in the office.",0
+"The recent product update received great feedback.",0
+"Remote work offers a lot of flexibility.",0
+"I'm not sure why the server is not responding.",0
+"A good weekend is necessary to recharge.",0
+"It's amazing how much the industry has evolved.",0
+"The canteen menu has some great options today.",0
+"I'm feeling very motivated to start this project.",0
+"The documentation for this tool is very helpful.",0
+"I wish I had more time to learn about AI.",0
+"The coffee machine is making a strange noise.",0
+"Sometimes I work better in a noisy environment.",0
+"The user metrics are looking very positive today.",0
+"I have high hopes for the upcoming release.",0
+"The webinar was very informative and engaging.",0
+"I'm glad we decided to adopt this technology.",0
+"The commute to the office was very fast today.",0
+"I think we are finally reaching a common ground.",0
+"The festive season is already approaching quickly.",0
+"I'm curious about the new design trends.",0
+"The collaboration between teams is excellent.",0
+"I don't think this logo matches our brand identity.",0
+"The team building activity was really fun.",0
+"I'm looking forward to the next long weekend.",0
+"The system is currently undergoing maintenance.",0
+"I remember when our team was only five people.",0
+"The office is very lively on Monday mornings.",0
+"I think we should focus on quality over quantity.",0
+"The water cooler is empty, someone should refill it.",0
+"I'm not a fan of these long status meetings.",0
+"The latest software update fixed some annoying bugs.",0
+"I believe we have a very strong team spirit.",0
+"The market competition is getting very intense.",0
+"I'm very satisfied with my current projects.",0
+"The company's core values resonate with me.",0
+"I need a short break to refresh my mind.",0
+"Cập nhật chính sách bảo mật vào cuối tuần này.",1
+"Dịch trang giới thiệu sản phẩm sang tiếng Nhật.",1
+"Nghiên cứu các phương pháp gắn kết nhóm từ xa.",1
+"Thiết lập môi trường kiểm thử cho tính năng mới.",1
+"Chuẩn bị bài thuyết trình cho buổi đánh giá quý.",1
+"Đặt in danh thiếp cho bộ phận kinh doanh.",1
+"Hẹn lịch họp 1-1 hàng tháng với người quản lý.",1
+"Tối ưu lại CSS để cải thiện hiệu suất trang web.",1
+"Xem xét ngân sách dự án và báo cáo các sai sót.",1
+"Phê duyệt các bản thiết kế mới cho ứng dụng di động.",1
+"Gửi báo cáo cuối cùng cho người tài trợ dự án.",1
+"Phối hợp lịch trình cho các bạn thực tập sinh hè.",1
+"Sửa lỗi hiển thị trên trang hồ sơ khách hàng.",1
+"Tạo lịch nội dung mạng xã hội cho tháng Bảy.",1
+"Phân chia các nhiệm vụ phát triển mới trong đợt này.",1
+"Viết tài liệu tích hợp API cho đội ngũ đối tác.",1
+"Cập nhật các thư viện phần mềm trong kho lưu trữ.",1
+"Tổ chức buổi đào tạo về hệ thống CRM mới.",1
+"Chuẩn bị danh sách khách mời cho sự kiện công ty.",1
+"Quét và tải lên các thỏa thuận dịch vụ đã ký.",1
+"Liên hệ lại với ứng viên sau buổi phỏng vấn.",1
+"Xác minh việc sao lưu dữ liệu trên máy chủ phụ.",1
+"Viết bản tóm tắt nội dung cuộc họp với khách hàng.",1
+"Tối ưu hóa hình ảnh trang chủ để tải nhanh hơn.",1
+"Dọn dẹp khu vực chung sau giờ nghỉ trưa.",1
+"Gọi cho ngân hàng để hỏi về khoản vay doanh nghiệp.",1
+"In áp phích cho buổi triển lãm thương mại sắp tới.",1
+"Gửi yêu cầu hoàn trả chi phí đi lại.",1
+"Gia hạn đăng ký tên miền hàng năm cho trang web.",1
+"Kiểm tra giao diện người dùng trên nhiều trình duyệt.",1
+"Cấu hình máy chủ email để gửi thư đi.",1
+"Viết một bài blog về các cột mốc của công ty.",1
+"Hẹn lịch trao đổi với cố vấn pháp lý vào ngày mai.",1
+"Cập nhật danh bạ công ty với thông tin nhân viên mới.",1
+"Thiết kế bản vẽ sơ bộ cho yêu cầu tính năng mới.",1
+"Xem xét kết quả kiểm toán bảo mật cùng nhóm.",1
+"Thực hiện kiểm tra tính hữu dụng cho bảng điều khiển.",1
+"Lưu trữ các dự án đã hoàn thành trên máy chủ chính.",1
+"Soạn thảo chương trình cho buổi họp phòng.",1
+"Kiểm tra trạng thái của các quảng cáo hiện tại.",1
+"Gửi bản cập nhật dự án cho tất cả các bên liên quan.",1
+"Thiết lập tài khoản dùng thử cho khách hàng tiềm năng.",1
+"Phối hợp với nhóm hậu cần để giao hàng.",1
+"Cài đặt các bản vá hệ điều hành mới nhất lên máy chủ.",1
+"Chuẩn bị tài liệu hướng dẫn cho nhân viên mới.",1
+"Tải các video hướng dẫn lên cổng thông tin nội bộ.",1
+"Tạo danh sách công việc cho buổi ra mắt sản phẩm.",1
+"Xem xét các thay đổi mã nguồn trong yêu cầu vừa rồi.",1
+"Yêu cầu phản hồi từ người tham gia sau buổi nói chuyện.",1
+"Gia hạn chứng chỉ bảo mật cho tên miền chính.",1
+"Bình minh sáng nay trông thật là tuyệt vời.",0
+"Tôi nghĩ nhóm chúng ta đang tiến bộ rất nhanh.",0
+"Đồ ăn nhẹ trong bếp hôm nay khá là ngon.",0
+"Không biết chúng ta có nên sắp xếp lại văn phòng không.",0
+"Có vẻ như mạng internet hôm nay hơi bị chậm.",0
+"Tôi cảm thấy cuối cùng chúng ta cũng vào guồng.",0
+"Văn phòng chiều nay yên tĩnh một cách lạ thường.",0
+"Sự sáng tạo thường đến từ những nơi không ngờ tới.",0
+"Suýt chút nữa là tôi quên gọi điện cho mẹ hôm nay.",0
+"Thiết kế ứng dụng mới nhìn rất hiện đại và tinh tế.",0
+"Bữa trưa rất ngon, nhưng giờ tôi thấy hơi no bụng.",0
+"Tôi thực sự hào hứng với tương lai của công ty.",0
+"Giao tiếp là yếu tố cốt lõi cho sự thành công của nhóm.",0
+"Cảnh núi non sau cơn mưa nhìn thật là rõ nét.",0
+"Tôi nghĩ mình đã để quên sạc máy tính ở văn phòng.",0
+"Bản cập nhật sản phẩm gần đây nhận được phản hồi tốt.",0
+"Làm việc từ xa mang lại cho chúng ta sự linh hoạt.",0
+"Tôi không chắc tại sao máy chủ lại không phản hồi.",0
+"Một ngày cuối tuần trọn vẹn là cần thiết để nạp năng lượng.",0
+"Thật kinh ngạc khi thấy ngành này đã phát triển thế nào.",0
+"Thực đơn căng tin hôm nay có vài lựa chọn rất tốt.",0
+"Tôi cảm thấy rất có động lực để bắt đầu dự án này.",0
+"Tài liệu hướng dẫn cho công cụ này rất hữu ích.",0
+"Ước gì tôi có thêm thời gian để tìm hiểu về AI.",0
+"Cái máy pha cà phê đang phát ra âm thanh lạ.",0
+"Đôi khi tôi làm việc tốt hơn trong không gian ồn ào.",0
+"Các chỉ số người dùng hôm nay trông rất tích cực.",0
+"Tôi đặt nhiều kỳ vọng vào đợt ra mắt sắp tới.",0
+"Buổi thảo luận trực tuyến rất nhiều thông tin bổ ích.",0
+"Tôi mừng là chúng ta đã quyết định dùng công nghệ này.",0
+"Quãng đường đến văn phòng hôm nay rất nhanh chóng.",0
+"Tôi nghĩ cuối cùng chúng ta cũng tìm được tiếng nói chung.",0
+"Mùa lễ hội đang đến rất gần với chúng ta rồi.",0
+"Tôi tò mò muốn biết các xu hướng thiết kế mới nhất.",0
+"Sự hợp tác giữa các nhóm với nhau thật là tuyệt.",0
+"Tôi không nghĩ logo này khớp với bản sắc thương hiệu.",0
+"Hoạt động xây dựng đội ngũ vừa rồi thực sự rất vui.",0
+"Tôi đang mong chờ đến kỳ nghỉ dài ngày tiếp theo.",0
+"Hệ thống hiện tại đang được tiến hành bảo trì.",0
+"Tôi nhớ hồi nhóm mình chỉ mới có năm người thôi.",0
+"Văn phòng rất nhộn nhịp vào các sáng thứ Hai.",0
+"Tôi nghĩ chúng ta nên tập trung vào chất lượng hơn số lượng.",0
+"Cái bình nước hết rồi, ai đó nên đi thay bình mới.",0
+"Tôi không thích mấy buổi họp tình hình dài dằng dặc.",0
+"Bản cập nhật phần mềm vừa rồi đã sửa mấy lỗi khó chịu.",0
+"Tôi tin rằng chúng ta có một tinh thần đồng đội rất mạnh.",0
+"Sự cạnh tranh trên thị trường đang trở nên gay gắt.",0
+"Tôi cảm thấy rất hài lòng với các dự án hiện tại.",0
+"Các giá trị cốt lõi của công ty rất phù hợp với tôi.",0
+"Tôi cần nghỉ một chút để đầu óc được tỉnh táo hơn.",0
+"Update the customer database with recent entries.",1
+"Translate the user dashboard into Portuguese.",1
+"Research current trends in UI/UX design.",1
+"Set up the production environment for the app.",1
+"Prepare a report for the monthly sales review.",1
+"Order stationery for the administrative office.",1
+"Schedule a team lunch for next Friday afternoon.",1
+"Refactor the JavaScript code for better efficiency.",1
+"Review the budget and identify potential savings.",1
+"Approve the final proofs for the printed brochure.",1
+"Submit the annual performance reviews by Friday.",1
+"Coordinate the logistics for the upcoming webinar.",1
+"Fix the alignment issues on the landing page.",1
+"Create a content plan for the social media channels.",1
+"Assign the support tickets to the available staff.",1
+"Document the deployment steps for the web server.",1
+"Update the security patches on all company PCs.",1
+"Conduct an interview for the marketing assistant role.",1
+"Prepare the agenda for the project kickoff meeting.",1
+"Scan the contracts and save them to the drive.",1
+"Follow up with the client regarding the proposal.",1
+"Verify the backup integrity of the cloud storage.",1
+"Write a summary of the quarterly business goals.",1
+"Optimize the database for faster query responses.",1
+"Clean the breakroom after the afternoon meeting.",1
+"Call the vendor to discuss the delivery delay.",1
+"Print the labels for the new product samples.",1
+"Submit the expense report for the business trip.",1
+"Renew the SSL certificate for the corporate site.",1
+"Test the mobile app on the latest Android version.",1
+"Configure the firewall for the office network.",1
+"Write a blog post about the team's achievements.",1
+"Schedule a call with the accountant for Monday.",1
+"Update the office phone list with new extensions.",1
+"Design a mockup for the new website homepage.",1
+"Review the results of the internal security audit.",1
+"Conduct a usability test for the checkout process.",1
+"Archive the old client files to the external drive.",1
+"Draft the goals for the next development sprint.",1
+"Check the status of the ongoing social media ads.",1
+"Send an update to the stakeholders about the delay.",1
+"Set up a demo of the software for the prospect.",1
+"Coordinate with the HR for the holiday party.",1
+"Install the latest software on the shared laptops.",1
+"Prepare the training manual for the new system.",1
+"Upload the product manual to the support portal.",1
+"Create a checklist for the server migration task.",1
+"Review the code in the latest merge request.",1
+"Request feedback from the team on the new policy.",1
+"Renew the subscription for the analytics tool.",1
+"The morning mist over the lake was very peaceful.",0
+"I think our new office layout is quite effective.",0
+"The office fruit basket is always empty so fast.",0
+"I wonder if we should switch to a different ISP.",0
+"It seems like the server is a little laggy today.",0
+"I feel like our communication has gotten better.",0
+"The office is very quiet and productive today.",0
+"Creativity is the heart of a successful business.",0
+"I almost forgot to water the plants this morning.",0
+"The new app interface is very clean and simple.",0
+"Lunch was very good, but I'm feeling a bit tired.",0
+"I'm really excited about our upcoming projects.",0
+"Trust is essential for any high-performing team.",0
+"The view from the balcony is amazing tonight.",0
+"I think I left my notebook in the small meeting room.",0
+"The recent update is getting a lot of positive press.",0
+"Working from home really helps with my focus.",0
+"I'm not sure why the database is so slow today.",0
+"A good night's sleep makes a big difference.",0
+"It's fascinating how much technology is changing.",0
+"The cafeteria has some really good options today.",0
+"I'm feeling very inspired to start my new task.",0
+"The help guide for this software is very clear.",0
+"I wish I had more time to explore new tools.",0
+"The coffee machine is out of water again, I think.",0
+"Sometimes I work better when there is background music.",0
+"The marketing data is looking very strong today.",0
+"I have high hopes for our team's performance.",0
+"The video conference was very clear and useful.",0
+"I'm glad we decided to use this new framework.",0
+"The commute this morning was surprisingly short.",0
+"I think we are finally starting to see some progress.",0
+"The holiday decorations are already going up.",0
+"I'm curious about the latest tech developments.",0
+"The cooperation between departments was great.",0
+"I don't think this font is very professional.",0
+"The workshop was very informative and engaging.",0
+"I'm looking forward to the next public holiday.",0
+"The system is currently undergoing an update.",0
+"I remember when our team only had three people.",0
+"The office is always busy on a Tuesday morning.",0
+"I think we should prioritize the user experience.",0
+"The water dispenser is empty again, someone help.",0
+"I'm not a fan of these long daily meetings.",0
+"The latest update fixed a few very annoying bugs.",0
+"I believe we have a very talented group of people.",0
+"The market is getting very competitive these days.",0
+"I'm very happy with how things are going.",0
+"The company culture is very supportive and open.",0
+"I need a short break to clear my thoughts.",0
+"Cập nhật cơ sở dữ liệu khách hàng với các mục mới.",1
+"Dịch bảng điều khiển người dùng sang tiếng Bồ Đào Nha.",1
+"Nghiên cứu các xu hướng thiết kế UI/UX hiện nay.",1
+"Thiết lập môi trường vận hành cho ứng dụng.",1
+"Chuẩn bị báo cáo đánh giá doanh số hàng tháng.",1
+"Đặt mua văn phòng phẩm cho phòng hành chính.",1
+"Hẹn lịch ăn trưa nhóm vào chiều thứ Sáu tới.",1
+"Tối ưu lại mã JavaScript để đạt hiệu quả tốt hơn.",1
+"Xem xét ngân sách và tìm cách tiết kiệm chi phí.",1
+"Phê duyệt các bản in thử cho tờ rơi quảng cáo.",1
+"Nộp các bản đánh giá hiệu suất năm trước thứ Sáu.",1
+"Phối hợp hậu cần cho buổi hội thảo trực tuyến.",1
+"Sửa các lỗi căn chỉnh trên trang chủ của website.",1
+"Lập kế hoạch nội dung cho các kênh mạng xã hội.",1
+"Phân chia các yêu cầu hỗ trợ cho nhân viên trực.",1
+"Viết hướng dẫn các bước triển khai máy chủ web.",1
+"Cập nhật các bản vá bảo mật cho máy tính công ty.",1
+"Thực hiện phỏng vấn cho vị trí trợ lý marketing.",1
+"Chuẩn bị chương trình cho buổi họp khởi động dự án.",1
+"Quét các bản hợp đồng và lưu vào ổ đĩa chung.",1
+"Liên hệ lại với khách hàng về bản đề xuất dự án.",1
+"Kiểm tra tính toàn vẹn của bản sao lưu đám mây.",1
+"Viết bản tóm tắt các mục tiêu kinh doanh quý.",1
+"Tối ưu hóa cơ sở dữ liệu để truy vấn nhanh hơn.",1
+"Dọn dẹp phòng nghỉ sau buổi họp chiều nay.",1
+"Gọi cho nhà cung cấp để thảo luận về việc trễ hàng.",1
+"In nhãn cho các mẫu sản phẩm mới của công ty.",1
+"Nộp báo cáo chi phí cho chuyến công tác vừa rồi.",1
+"Gia hạn chứng chỉ SSL cho trang web tập đoàn.",1
+"Kiểm tra ứng dụng trên phiên bản Android mới nhất.",1
+"Cấu hình tường lửa cho hệ thống mạng văn phòng.",1
+"Viết một bài đăng về các thành tựu của đội ngũ.",1
+"Hẹn lịch gọi điện với kế toán vào thứ Hai tới.",1
+"Cập nhật danh sách số điện thoại nội bộ mới.",1
+"Thiết kế bản phác thảo giao diện trang chủ mới.",1
+"Xem xét kết quả của cuộc kiểm tra bảo mật nội bộ.",1
+"Thực hiện kiểm tra tính dễ dùng cho quy trình mua hàng.",1
+"Lưu trữ các hồ sơ khách hàng cũ vào ổ cứng ngoài.",1
+"Soạn thảo các mục tiêu cho đợt phát triển tiếp theo.",1
+"Kiểm tra trạng thái các quảng cáo trên mạng xã hội.",1
+"Gửi thông tin cập nhật cho các bên về việc chậm trễ.",1
+"Thiết lập buổi dùng thử phần mềm cho khách hàng.",1
+"Phối hợp với phòng nhân sự cho buổi tiệc lễ.",1
+"Cài đặt phần mềm mới nhất lên các máy tính chung.",1
+"Chuẩn bị tài liệu đào tạo cho hệ thống mới.",1
+"Tải tài liệu hướng dẫn sản phẩm lên cổng hỗ trợ.",1
+"Tạo danh sách kiểm tra cho việc di chuyển máy chủ.",1
+"Xem xét mã nguồn trong yêu cầu hợp nhất mới nhất.",1
+"Yêu cầu nhóm cho ý kiến về chính sách mới.",1
+"Gia hạn gói đăng ký công cụ phân tích dữ liệu.",1
+"Lớp sương mù sáng nay trên hồ thật yên bình.",0
+"Tôi nghĩ bố cục văn phòng mới khá là hiệu quả.",0
+"Giỏ trái cây ở văn phòng lúc nào cũng hết rất nhanh.",0
+"Không biết chúng ta có nên đổi nhà mạng khác không.",0
+"Có vẻ như máy chủ hôm nay hơi bị giật lag.",0
+"Tôi cảm thấy việc giao tiếp của chúng ta đã tốt hơn.",0
+"Văn phòng hôm nay rất yên tĩnh và làm việc hiệu quả.",0
+"Sự sáng tạo là trái tim của một doanh nghiệp thành công.",0
+"Suýt nữa thì tôi quên tưới cây vào sáng nay rồi.",0
+"Giao diện ứng dụng mới nhìn rất sạch sẽ và đơn giản.",0
+"Bữa trưa rất tuyệt, nhưng giờ tôi thấy hơi mệt mỏi.",0
+"Tôi thực sự hào hứng với các dự án sắp tới của mình.",0
+"Sự tin tưởng là thiết yếu cho bất kỳ nhóm xuất sắc nào.",0
+"Cảnh nhìn từ ban công tối nay thật là tuyệt vời.",0
+"Tôi nghĩ mình đã để quên sổ tay ở phòng họp nhỏ.",0
+"Bản cập nhật gần đây nhận được rất nhiều lời khen.",0
+"Làm việc tại nhà thực sự giúp tôi tập trung hơn.",0
+"Tôi không chắc tại sao cơ sở dữ liệu lại chậm thế.",0
+"Một giấc ngủ ngon tạo ra sự khác biệt rất lớn.",0
+"Thật thú vị khi thấy công nghệ thay đổi nhiều thế nào.",0
+"Căng tin hôm nay có vài món ăn thực sự rất ngon.",0
+"Tôi cảm thấy rất cảm hứng để bắt đầu việc mới.",0
+"Hướng dẫn trợ giúp cho phần mềm này rất rõ ràng.",0
+"Ước gì tôi có thêm thời gian khám phá công cụ mới.",0
+"Máy pha cà phê lại hết nước rồi thì phải.",0
+"Đôi khi tôi làm việc tốt hơn khi có nhạc nền.",0
+"Dữ liệu marketing hôm nay trông rất là mạnh mẽ.",0
+"Tôi có kỳ vọng cao vào hiệu suất của nhóm mình.",0
+"Buổi họp trực tuyến vừa rồi rất rõ ràng và hữu ích.",0
+"Tôi mừng là mình đã quyết định dùng framework mới.",0
+"Đường đi làm sáng nay ngắn đến mức bất ngờ luôn.",0
+"Tôi nghĩ chúng ta đã bắt đầu thấy sự tiến triển rồi.",0
+"Các đồ trang trí lễ hội đã bắt đầu được treo lên.",0
+"Tôi tò mò về các bước phát triển công nghệ mới nhất.",0
+"Sự hợp tác giữa các phòng ban thật là tuyệt vời.",0
+"Tôi không nghĩ phông chữ này nhìn chuyên nghiệp lắm.",0
+"Buổi đào tạo rất nhiều thông tin và thú vị.",0
+"Tôi đang mong chờ đến ngày nghỉ lễ tiếp theo.",0
+"Hệ thống hiện tại đang được thực hiện cập nhật.",0
+"Tôi nhớ hồi nhóm mình chỉ mới có ba người thôi.",0
+"Văn phòng lúc nào cũng bận rộn vào sáng thứ Ba.",0
+"Tôi nghĩ chúng ta nên ưu tiên trải nghiệm người dùng.",0
+"Bình nước lại hết rồi, ai đó giúp một tay với.",0
+"Tôi không thích mấy buổi họp hàng ngày dài dòng.",0
+"Bản cập nhật mới nhất đã sửa vài lỗi rất khó chịu.",0
+"Tôi tin rằng chúng ta có một nhóm người rất tài năng.",0
+"Thị trường đang trở nên rất cạnh tranh dạo này.",0
+"Tôi rất hạnh phúc với mọi thứ đang diễn ra.",0
+"Văn hóa công ty rất cởi mở và luôn hỗ trợ nhau.",0
+"Tôi cần nghỉ một lát để làm sạch suy nghĩ của mình.",0
+"Kính gửi Anh/Chị quản lý và các bạn đồng nghiệp,",0
+"Chào mọi người, chúc mọi người một tuần mới làm việc hiệu quả.",0
+"Dear team, please see the weekly update below.",0
+"Hi [Name], hope you are having a great day.",0
+"Thân gửi toàn thể cán bộ nhân viên công ty,",0
+"Chào Anh/Chị, Em xin phép gửi lời chào và lời chúc sức khỏe ạ.",0
+"Hi Thanh Bình Đỗ, Based on your subscription, our Job Robot found 6 new java .net python jobs in Ho Chi Minh for you",0
+"Kính gửi Anh/Chị quản lý, Em xin phép cập nhật tiến độ công việc liên quan đến việc nghiên cứu tính năng mới trên phần mềm TopSolid'Wood 7.20 tính đến ngày hôm nay: 1.",0
+"Based on your profile, we found 10 new software engineer jobs in Hanoi.",0
+"Hệ thống tự động: Tài khoản của bạn đã được đăng nhập từ thiết bị mới.",0
+"Notification: Your subscription will expire in 3 days.",0
+"Job Robot found 5 new remote react native developer jobs for you.",0
+"Tin nhắn tự động từ Gitlab: Pipeline đã chạy thành công cho nhánh main.",0
+"[Jenkins] Build #142 passed successfully after 4 minutes.",0
+"Google Alerts: New results for your monitored keyword 'Python NLP'.",0
+"[GitHub] Security alert: A vulnerable dependency was found in your repository.",0
+"Các hạng mục đã hoàn thành trong tuần:",0
+"Danh sách lỗi còn tồn đọng:",0
+"Kế hoạch dự kiến cho tháng sau:",0
+"Tình hình nhân sự quý 2:",0
+"Biểu đồ tăng trưởng doanh thu:",0
+"Kết quả nghiên cứu tính năng mới trên TopSolid'Wood:",0
+"Báo cáo tổng kết chương trình khuyến mãi tháng 5:",0
+"Biên bản cuộc họp định kỳ ngày 25/05:",0
+"Tài liệu hướng dẫn sử dụng API hệ thống (Bản thảo):",0
+"Danh sách các từ khóa hot nhất tuần qua:",0
+"Hôm nay em đã nghiên cứu xong tính năng xuất file 3D trên phần mềm.",0
+"Tính đến thời điểm hiện tại, dự án đang chạy đúng tiến độ.",0
+"Phần mềm TopSolid'Wood phiên bản 7.20 chạy khá mượt mà trên máy mới.",0
+"Tôi thấy ngôn ngữ Python rất mạnh mẽ trong việc xử lý dữ liệu NLP.",0
+"Công việc dạo này bận rộn nhưng mọi người vẫn rất vui vẻ.",0
+"Tuần trước nhóm mình đã có một buổi tối teambuilding rất ý nghĩa.",0
+"Báo cáo tài chính đã được gửi đi vào sáng ngày hôm qua.",0
+"Dữ liệu marketing hôm nay trông rất là mạnh mẽ.",0
+"Tôi nghĩ chúng ta đã bắt đầu thấy sự tiến triển rồi.",0
+"Bản cập nhật mới nhất đã sửa vài lỗi rất khó chịu.",0
+"Hệ thống hiện tại đang được thực hiện cập nhật.",0
+"Văn phòng lúc nào cũng bận rộn vào sáng thứ Ba.",0
+"Tôi rất hài lòng với kết quả thử nghiệm hiệu năng của server.",0
+"Mọi người trong phòng R&D đang tập trung tối ưu thuật toán.",0
+"Buổi seminar công nghệ chiều nay diễn ra rất thành công.",0
+"Hôm nay thời tiết đẹp thích hợp để làm việc tại quán cà phê.",0
+"Ứng dụng vừa nhận được đánh giá 5 sao từ người dùng trên Store.",0
+"Đội ngũ hỗ trợ kỹ thuật luôn túc trực để đảm bảo hệ thống vận hành ổn định.",0
+"Tài liệu này cung cấp cái nhìn tổng quan về kiến trúc microservices.",0
+"Chúng ta đã đạt được 90% mục tiêu đề ra cho chiến dịch này.",0
+"Mã nguồn của module thanh toán đã được review kỹ lưỡng.",0
+"Các slide thuyết trình cho buổi họp ngày mai đã chuẩn bị xong.",0
+"Không khí làm việc tại văn phòng mới rất năng động và sáng tạo.",0
+"Chi phí vận hành tháng này giảm đáng kể nhờ tối ưu hạ tầng cloud.",0
+"Cảm ơn mọi người đã nỗ lực hết mình trong đợt phát hành sản phẩm vừa qua.",0
+"Đồng nghiệp của tôi vừa chia sẻ một bài viết rất hay về Docker.",0
+"Hệ thống CRM mới giúp tiết kiệm rất nhiều thời gian quản lý thông tin.",0
+"Việc khảo sát ý kiến khách hàng mang lại nhiều thông tin giá trị.",0
+"Các lỗi giao diện trên trình duyệt Safari đã được đội frontend xử lý.",0
+"Tôi vừa hoàn thành khóa học ngắn hạn về quản trị cơ sở dữ liệu.",0
+"Dự án này sử dụng PostgreSQL làm hệ quản trị cơ sở dữ liệu chính.",0
+"Mọi thông tin chi tiết về chính sách mới đã được đăng tải trên wiki công ty.",0
+"Phòng Hành chính đang tiến hành rà soát toàn bộ hợp đồng lao động.",0
+"Ban Giám đốc đang xem xét đề xuất điều chỉnh lương thưởng quý 3.",0
+"Hệ thống email nội bộ sẽ được bảo trì vào cuối tuần này.",0
+"Hiện tại chưa có lịch họp Hội đồng thành viên tháng sau.",0
+"Bộ phận IT đang kiểm tra nguyên nhân mất kết nối VPN.",0
+"Phòng Kinh doanh đang tổng hợp báo cáo doanh số tháng 5.",0
+"Công ty đã nhận được thông báo thuế từ cơ quan chức năng.",0
+"Khách hàng lớn đang xem xét lại phương án hợp tác ban đầu.",0
+"Nhà cung cấp đang chuẩn bị báo giá mới cho lô hàng tháng 7.",0
+"Đội dự án đang thảo luận phương án mở rộng tính năng chatbot.",0
+"Bộ phận Marketing đang lên kế hoạch cho chiến dịch quảng cáo Tết.",0
+"Tòa nhà đang được kiểm tra hệ thống phòng cháy chữa cháy định kỳ.",0
+"Ngân hàng đang xác thực giao dịch chuyển tiền quốc tế.",0
+"Sàn thương mại điện tử đang nâng cấp cổng thanh toán.",0
+"Nộp báo cáo thuế tháng 5 về phòng Kế toán trước ngày 10/6.",1
+"Kiểm tra lại toàn bộ quyền truy cập trên hệ thống ERP.",1
+"Liên hệ anh Tuấn để xác nhận cấu hình máy chủ mới.",1
+"Cập nhật sơ đồ tổ chức công ty trên cổng nội bộ trước 20/6.",1
+"Gửi bản mềm báo cáo dự án cho trưởng phòng trước 5 PM.",1
+"Xác nhận tham gia đào tạo bắt buộc về bảo mật qua email.",1
+"Hoàn thành đánh giá nhân viên quý 2 trước ngày 30/6.",1
+"Đóng bảo hiểm xã hội tháng 6 qua cổng dịch vụ công trước 20/6.",1
+"Nộp đơn xin nghỉ phép qua hệ thống chấm công trước thứ Hai.",1
+"Ký xác nhận biên bản họp và nộp lại văn thư.",1
+"Đăng ký máy chiếu cho buổi họp ngày mai qua lịch phòng họp.",1
+"Gửi bản cam kết bảo mật dữ liệu cho bộ phận pháp chế.",1
+"Reset mật khẩm tài khoản admin trên môi trường staging.",1
+"Báo cáo tiến độ sprint hàng tuần qua kênh Slack #daily-standup.",1
+"Tải invoice từ cổng nhà cung cấp và lưu vào thư mục shared.",1
+"Phân công người trực hệ thống trong dịp nghỉ lễ 2/9.",1
+"Gửi thông báo hủy lịch họp tới toàn bộ người tham dự.",1
+"Dọn dẹp ổ C trên máy chủ build để giải phóng dung lượng.",1
+"Viết lại đoạn văn bản trong email gửi khách hàng theo mẫu mới.",1
+"Kiểm tra lại số dư tài khoản ngân hàng công ty trước khi hạch toán.",1
+"Văn phòng Khoa đang tiến hành rà soát hồ sơ xét học bổng khuyến khích học tập học kỳ 1.",0
+"Phòng Đào tạo đang tổng hợp điểm rèn luyện toàn khóa.",0
+"Nhà trường đã nhận được văn bản hướng dẫn xét tốt nghiệp từ Bộ.",0
+"Hệ thống đăng ký môn học sẽ được bảo trì vào cuối tuần này.",0
+"Hiện tại chưa có lịch thi chính thức học kỳ 2.",0
+"Ban chủ nhiệm khoa đang xem xét điều chỉnh chuẩn đầu ra ngành.",0
+"Trung tâm Khảo thí đang cập nhật kết quả thi lên hệ thống.",0
+"Bộ phận Công tác sinh viên đang rà soát danh sách sinh viên được xét học bổng.",0
+"Nhà trường đang tổ chức đánh giá chất lượng giảng dạy học kỳ 1.",0
+"Phòng Kế hoạch - Tài chính đang kiểm tra số dư công nợ học phí của sinh viên.",0
+"Hội đồng Khoa học đang xem xét đề cương chi tiết học phần mới.",0
+"Đoàn Thanh niên đang phát động phong trào hiến máu nhân đạo.",0
+"Khoa đang lấy ý kiến đánh giá của sinh viên về hoạt động giảng dạy.",0
+"Phòng Hành chính đang sắp xếp lịch trực tết nguyên đán.",0
+"Trung tâm Thư viện đang số hóa tài liệu học tập cũ.",0
+"Nộp bảng điểm học kỳ 1 về văn phòng khoa trước ngày 10/6.",1
+"Sinh viên kiểm tra lại thông tin đăng ký tín chỉ trên hệ thống.",1
+"Liên hệ cô Thủy để xác nhận lịch bảo vệ khóa luận.",1
+"Cập nhật ảnh thẻ trên cổng thông tin sinh viên trước 20/6.",1
+"Gửi bản mềm bài tập lớn về nhóm trưởng trước 5 PM chiều nay.",1
+"Xác nhận đăng ký tham gia hiến máu với lớp trưởng trước thứ Sáu.",1
+"Hoàn thành đánh giá giảng viên trực tuyến trước ngày 30/5.",1
+"Đóng học phí học kỳ 2 qua cổng thanh toán trước 15/6.",1
+"Nộp đơn xin cấp lại thẻ sinh viên tại phòng Công tác sinh viên.",1
+"Ký xác nhận giấy thực tập và nộp lại văn phòng khoa.",1
+"Đăng ký đồ án tốt nghiệp qua hệ thống trước 5/6.",1
+"Gửi bản cam kết không vi phạm quy chế thi cho giám thị.",1
+"Nhập mã số bài thi trên phiếu trả lời trắc nghiệm.",1
+"Báo cáo tiến độ khóa luận với giảng viên hướng dẫn hàng tuần.",1
+"Tải biên lai đóng học phí và lưu lại theo yêu cầu.",1
